@@ -1,0 +1,162 @@
+{
+  "Name": "ymia_v_kuradashi_buhin",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 15,
+      "Name": "製番",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 20,
+      "Name": "倉出品番",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 50,
+      "Name": "品名",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 50,
+      "Name": "規格・寸法",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "int",
+      "MaxLength": -1,
+      "Name": "在庫管理区分",
+      "ColumnType": "System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 5,
+      "Name": "区分名称",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 5,
+      "Name": "倉出工程",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "text",
+      "MaxLength": 16384,
+      "Name": "伝票番号",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 8,
+      "Name": "取引先コード",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 50,
+      "Name": "取引先名",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "date",
+      "MaxLength": -1,
+      "Name": "納期",
+      "ColumnType": "System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "date",
+      "MaxLength": -1,
+      "Name": "受入日",
+      "ColumnType": "System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 10,
+      "Name": "倉出予定日",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 10,
+      "Name": "倉出4日前",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "decimal",
+      "MaxLength": -1,
+      "Name": "予定数量",
+      "ColumnType": "System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 50,
+      "Name": "単位",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 20,
+      "Name": "ロケーション（棚番）",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 2,
+      "Name": "購買区分",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    }
+  ],
+  "ExternalDatabaseInfo": {
+    "DataBaseType": "6db454c0-531c-4395-9122-921a18942902",
+    "ConnectionId": "MySql1",
+    "SourceTableName": "ymia_v_kuradashi_buhin",
+    "SourceTableSchema": "",
+    "CreateViewSql": "select `t`.`SEIBAN` AS `製番`,`t`.`HINBAN` AS `倉出品番`,`m`.`HINMEI` AS `品名`,`m`.`KIKAKU` AS `規格・寸法`,`m`.`ZAIKO_KANRI_KUBUN` AS `在庫管理区分`,(case `m`.`ZAIKO_KANRI_KUBUN` when 200 then 'ひもつき品' when 111 then '在庫品' when 121 then '在庫品' when 171 then '在庫品' when 191 then '在庫品' else '-' end) AS `区分名称`,`t`.`KURADASHI_KOTEI` AS `倉出工程`,coalesce(convert(group_concat(distinct `hm`.`DENPYO_NBR` order by `hm`.`DENPYO_NBR` ASC separator ', ') using utf8mb4),'-') AS `伝票番号`,coalesce(`h`.`TORIHIKISAKI_CODE`,'-') AS `取引先コード`,coalesce(`h`.`TORIHIKISAKI_NAME`,'-') AS `取引先名`,`h`.`NOKI` AS `納期`,max(`uke`.`UKEIRE_DATE`) AS `受入日`,coalesce(cast(min(`jm`.`KAISHI_DATE`) as char charset utf8mb4),'-') AS `倉出予定日`,coalesce(cast((min(`jm`.`KAISHI_DATE`) - interval 4 day) as char charset utf8mb4),'-') AS `倉出4日前`,sum(distinct `t`.`SHOYO_RYO`) AS `予定数量`,`nm`.`MEISHO` AS `単位`,(case when ((`m`.`TANABAN` is null) or (trim(replace(`m`.`TANABAN`,' ','')) = '')) then '-' else `m`.`TANABAN` end) AS `ロケーション（棚番）`,(case `t`.`KOBAI_KUBUN` when 0 then '内製' when 1 then '外製' else '-' end) AS `購買区分` from ((((((`tbuhink` `t` join (select `m1`.`HINBAN` AS `HINBAN`,`m1`.`HINMEI` AS `HINMEI`,`m1`.`KIKAKU` AS `KIKAKU`,`m1`.`TANI_CODE` AS `TANI_CODE`,`m1`.`TANABAN` AS `TANABAN`,`m1`.`ZAIKO_KANRI_KUBUN` AS `ZAIKO_KANRI_KUBUN`,`m1`.`KAITEI_SEQ_NBR` AS `KAITEI_SEQ_NBR` from (`mhinban` `m1` join (select `mhinban`.`HINBAN` AS `HINBAN`,max(`mhinban`.`KAITEI_SEQ_NBR`) AS `max_seq` from `mhinban` group by `mhinban`.`HINBAN`) `m2` on(((`m1`.`HINBAN` = `m2`.`HINBAN`) and (`m1`.`KAITEI_SEQ_NBR` = `m2`.`max_seq`))))) `m` on((`t`.`HINBAN` = `m`.`HINBAN`))) left join `tbuhinjm` `jm` on((`t`.`ID` = `jm`.`BUHIN_KOSEI_ID`))) left join `thatchum` `hm` on((`t`.`ID` = `hm`.`BUHIN_KOSEI_ID`))) left join `thatchu` `h` on((`hm`.`HATCHU_NBR` = `h`.`HATCHU_NBR`))) left join `tukeire` `uke` on((`hm`.`DENPYO_NBR` = `uke`.`DENPYO_NBR`))) left join `mname` `nm` on(((`nm`.`MEISHO_KUBUN` = 48) and (`nm`.`MEISHO_CODE` = `m`.`TANI_CODE`)))) where ((`t`.`KURADASHI_KOTEI` is not null) and (`t`.`KURADASHI_KOTEI` <> '')) group by `t`.`SEIBAN`,`t`.`HINBAN`,`m`.`HINMEI`,`m`.`KIKAKU`,`m`.`ZAIKO_KANRI_KUBUN`,`t`.`KURADASHI_KOTEI`,`h`.`TORIHIKISAKI_CODE`,`h`.`TORIHIKISAKI_NAME`,`h`.`NOKI`,`nm`.`MEISHO`,(case when ((`m`.`TANABAN` is null) or (trim(replace(`m`.`TANABAN`,' ','')) = '')) then '-' else `m`.`TANABAN` end),`t`.`KOBAI_KUBUN`",
+    "ViewInfo": {
+      "ViewName": "ymia_v_kuradashi_buhin",
+      "IsUpdatable": true,
+      "QueryColumns": []
+    }
+  },
+  "Relations": [
+    {
+      "PrimaryTable": "ymia_v_kuradashi_kotei_select",
+      "PrimaryColumn": "倉出工程コード",
+      "ForeignTable": "ymia_v_kuradashi_buhin",
+      "ForeignColumn": "倉出工程"
+    }
+  ],
+  "Indexes": []
+}

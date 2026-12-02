@@ -1,0 +1,1363 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "13": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 30.0
+        }
+      },
+      "14": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 30.0
+        }
+      }
+    },
+    "Count": 43
+  },
+  "Cols": {
+    "Count": 86
+  },
+  "Values": {
+    "2,31": "検索ページへ戻る",
+    "2,40": "在庫品チェック",
+    "3,7": "ひもつき品",
+    "8,2": "工事No.",
+    "8,11": "工事名称",
+    "8,26": "倉出工程",
+    "8,31": "反映",
+    "8,37": "ALL",
+    "8,43": "レポート",
+    "13,2": "部品コード",
+    "13,11": "名称",
+    "13,35": "数量",
+    "13,40": "納入予定日",
+    "13,54": "仕入先コード",
+    "13,61": "仕入先名",
+    "13,82": "区分確認"
+  },
+  "AttachInfos": {
+    "2,31": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
+            "PageName": "倉出情報一覧",
+            "DeleteCachedQuery": true
+          }
+        ],
+        "Text": "検索ページへ戻る",
+        "TemplateKey": "検索",
+        "Icon": {
+          "Name": "Arrow/347_move_first.svg",
+          "BuiltIn": true,
+          "Color": "Background 1",
+          "UseCellTypeForeColor": true
+        }
+      }
+    },
+    "2,40": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
+            "PageName": "在庫品ページ",
+            "PassValues": [
+              {
+                "Source": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=ひもつき品ページ!C10"
+                },
+                "TargetCell": {
+                  "SerializeProperty": "=在庫品ページ!C10"
+                }
+              }
+            ],
+            "DeleteCachedQuery": true
+          },
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "ymia_v_kuradashi_buhin",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+              "SubConditions": [
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "ColumnBindingInfo": {
+                    "TableName": "ymia_v_kuradashi_buhin",
+                    "ColumnName": "製番",
+                    "GUID": "c56d31b2-396d-4606-aa32-a6f04794e99f"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=ひもつき品ページ!C10"
+                  }
+                },
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "ColumnBindingInfo": {
+                    "TableName": "ymia_v_kuradashi_buhin",
+                    "ColumnName": "区分名称",
+                    "GUID": "20de51c6-548f-47c8-b8ed-2bb10d88527b"
+                  },
+                  "Value": "在庫品"
+                }
+              ]
+            },
+            "ID": "ff923faafdd54a44af42080a56ce6cbb",
+            "Disabled": true
+          }
+        ],
+        "Text": "在庫品チェック",
+        "TemplateKey": "在庫品",
+        "RightIcon": {
+          "Name": "Arrow/348_move_last.svg",
+          "BuiltIn": true,
+          "Color": "Background 1",
+          "UseCellTypeForeColor": true
+        }
+      }
+    },
+    "8,31": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "ymia_v_kuradashi_buhin",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+              "SubConditions": [
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "ColumnBindingInfo": {
+                    "TableName": "ymia_v_kuradashi_buhin",
+                    "ColumnName": "区分名称",
+                    "GUID": "39e95086-23e9-40ce-a689-9659060f0c26"
+                  },
+                  "Value": "ひもつき品"
+                },
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "ColumnBindingInfo": {
+                    "TableName": "ymia_v_kuradashi_buhin",
+                    "ColumnName": "倉出工程",
+                    "GUID": "b9ad70d3-5416-4644-9f0d-52a4ec6f24b5"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=ひもつき品ページ!AA10"
+                  }
+                },
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "ColumnBindingInfo": {
+                    "TableName": "ymia_v_kuradashi_buhin",
+                    "ColumnName": "製番",
+                    "GUID": "4d0daa99-74c8-486d-8f21-10a13e324bdb"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=ひもつき品ページ!C10"
+                  }
+                }
+              ]
+            },
+            "ID": "f20d8139075d483ca8f8a78c4248071f"
+          }
+        ],
+        "Text": "反映",
+        "TemplateKey": "ひもつき品_反映_ALL_レポ_",
+        "Icon": {
+          "Name": "Application/045_search_6.svg",
+          "BuiltIn": true,
+          "Color": "Background 1",
+          "UseCellTypeForeColor": true
+        }
+      }
+    },
+    "8,37": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "ymia_v_kuradashi_buhin",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+              "SubConditions": [
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "ColumnBindingInfo": {
+                    "TableName": "ymia_v_kuradashi_buhin",
+                    "ColumnName": "区分名称",
+                    "GUID": "54e158d3-5f5a-4cff-a1b0-46f2c0ee0cdc"
+                  },
+                  "Value": "ひもつき品"
+                },
+                {
+                  "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                  "ColumnBindingInfo": {
+                    "TableName": "ymia_v_kuradashi_buhin",
+                    "ColumnName": "製番",
+                    "GUID": "45b87f08-fa51-48c6-8902-d689ba2fd54d"
+                  },
+                  "Value": {
+                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                    "SerializeProperty": "=ひもつき品ページ!C10"
+                  }
+                }
+              ]
+            },
+            "ID": "1847c31e773e42bcac9e4f6aeb3b3cd8"
+          }
+        ],
+        "Text": "ALL",
+        "TemplateKey": "ひもつき品_反映_ALL_レポ_"
+      }
+    },
+    "8,43": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.OpenActiveReportCommand, ServerDesignerCommon",
+            "SessionGuid": "ef2ee870-e007-47bb-9c9e-f80b4470ab95",
+            "OpenReportName": "倉出しメニュー（ひもつき品）",
+            "SideBarPosition": 0,
+            "PassParameters": [
+              {
+                "TargetParameter": "工事番号",
+                "SourceValue": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=ひもつき品ページ!C10"
+                }
+              },
+              {
+                "TargetParameter": "工事No",
+                "SourceValue": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=ひもつき品ページ!C10"
+                }
+              },
+              {
+                "TargetParameter": "倉出工程",
+                "SourceValue": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=ひもつき品ページ!AA10"
+                }
+              }
+            ],
+            "Comments": ""
+          }
+        ],
+        "Text": "レポート",
+        "TemplateKey": "ひもつき品_反映_ALL_レポ_",
+        "Icon": {
+          "Name": "Application/130_list_2.svg",
+          "BuiltIn": true,
+          "Color": "Background 1",
+          "UseCellTypeForeColor": true
+        }
+      }
+    },
+    "9,11": {
+      "BindingInfo": {
+        "TableName": "tjuchu",
+        "ColumnName": "HANBAI_KATASHIKI",
+        "GUID": "ac84fccc-b7fa-4a78-a307-57778e2195e7"
+      }
+    },
+    "9,26": {
+      "CellType": {
+        "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+        "MaxDropDownItemCount": 10,
+        "TemplateKey": "_RS_LightLine_Translucent_SmallRoundCorner_Normal1",
+        "IsBounding": true,
+        "DataSource": "ymia_v_kuradashi_kotei_select",
+        "ValueColumnBindingInfo": {
+          "TableName": "ymia_v_kuradashi_kotei_select",
+          "ColumnName": "倉出工程コード",
+          "GUID": "120ff90e-29c3-4e99-b4e8-07a3861a59a6"
+        },
+        "DisplayColumnBindingInfo": {
+          "TableName": "ymia_v_kuradashi_kotei_select",
+          "ColumnName": "倉出工程コード",
+          "GUID": "338cdd5e-af2f-4948-a593-d2d12c74fa59"
+        },
+        "ItemsQuery": {
+          "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+          "ColumnBindingInfo": {
+            "TableName": "ymia_v_kuradashi_kotei_select",
+            "ColumnName": "製番",
+            "GUID": "711d55b5-4e03-42f1-bb7a-aac4cba828d5"
+          },
+          "Value": {
+            "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+            "SerializeProperty": "=ひもつき品ページ!C10"
+          }
+        },
+        "ItemsSort": {
+          "OrderByColumns": [
+            {
+              "ColumnBindingInfo": {
+                "TableName": "ymia_v_kuradashi_kotei_select",
+                "ColumnName": "倉出工程コード",
+                "GUID": "da8f989b-04d5-4b85-92ad-357209decf5f"
+              },
+              "Order": 0
+            }
+          ]
+        }
+      }
+    },
+    "13,1": {
+      "ListViewInfo": {
+        "Name": "リストビュー1",
+        "TableName": "ymia_v_kuradashi_buhin",
+        "RowIndex": 13,
+        "ColumnIndex": 1,
+        "RowCount": 29,
+        "ColumnCount": 85,
+        "TopCondition": null,
+        "TableLoadOnDemandInfo": {
+          "IsEnabled": true
+        },
+        "ListViewStyleName": "ひもつき品",
+        "ShowColumnHeaderInDesigner": true,
+        "IsRowHeaderCheckBoxVisible": true,
+        "ShowEditStatusIcon": true,
+        "AllowEditInListview": true,
+        "AutoFitColumnWidth": true,
+        "CommitType": 1
+      }
+    },
+    "14,2": {
+      "BindingInfo": {
+        "TableName": "ymia_v_kuradashi_buhin",
+        "ColumnName": "倉出品番",
+        "GUID": "054c7b55-df28-430b-ad7d-b4814941a04d"
+      }
+    },
+    "14,11": {
+      "BindingInfo": {
+        "TableName": "ymia_v_kuradashi_buhin",
+        "ColumnName": "品名",
+        "GUID": "2a529a26-c91e-419a-a8b3-6f1b8396f08b"
+      }
+    },
+    "14,23": {
+      "BindingInfo": {
+        "TableName": "ymia_v_kuradashi_buhin",
+        "ColumnName": "規格・寸法",
+        "GUID": "116c2454-18f0-4066-af71-4b219c4330a3"
+      }
+    },
+    "14,35": {
+      "NameUsedInJavaScript": "数量",
+      "BindingInfo": {
+        "TableName": "ymia_v_kuradashi_buhin",
+        "ColumnName": "予定数量",
+        "GUID": "e839ae4e-fc18-475e-b06d-3e0167626cb6"
+      }
+    },
+    "14,38": {
+      "NameUsedInJavaScript": "単位",
+      "BindingInfo": {
+        "TableName": "ymia_v_kuradashi_buhin",
+        "ColumnName": "単位",
+        "GUID": "37eb26b3-3f12-4a64-8cdb-d8914e325265"
+      }
+    },
+    "14,40": {
+      "NameUsedInJavaScript": "納入予定日",
+      "BindingInfo": {
+        "TableName": "ymia_v_kuradashi_buhin",
+        "ColumnName": "納期",
+        "GUID": "efcbc9ee-2ee2-4315-8faa-4e9ed23e0c9b"
+      }
+    },
+    "14,47": {
+      "NameUsedInJavaScript": "受入日",
+      "BindingInfo": {
+        "TableName": "ymia_v_kuradashi_buhin",
+        "ColumnName": "受入日",
+        "GUID": "88a2057e-53ad-4949-add4-a7c09510f5ed"
+      }
+    },
+    "14,54": {
+      "NameUsedInJavaScript": "仕入先コード",
+      "BindingInfo": {
+        "TableName": "ymia_v_kuradashi_buhin",
+        "ColumnName": "取引先コード",
+        "GUID": "9e8e8e3a-190c-43a7-a1e1-644308caf0ee"
+      }
+    },
+    "14,61": {
+      "NameUsedInJavaScript": "仕入先名",
+      "BindingInfo": {
+        "TableName": "ymia_v_kuradashi_buhin",
+        "ColumnName": "取引先名",
+        "GUID": "c181b33d-d39e-4b95-9e1c-68a95a904a8a"
+      }
+    },
+    "14,71": {
+      "NameUsedInJavaScript": "倉出工程",
+      "BindingInfo": {
+        "TableName": "ymia_v_kuradashi_buhin",
+        "ColumnName": "倉出工程",
+        "GUID": "06e558f6-549b-45a8-86a5-4da66cefa4e5"
+      }
+    },
+    "14,75": {
+      "BindingInfo": {
+        "TableName": "ymia_v_kuradashi_buhin",
+        "ColumnName": "製番",
+        "GUID": "74027f1d-1c66-4853-b3e8-e63ba8d3a0a6"
+      }
+    },
+    "14,82": {
+      "NameUsedInJavaScript": "区分確認",
+      "BindingInfo": {
+        "TableName": "ymia_v_kuradashi_buhin",
+        "ColumnName": "区分名称",
+        "GUID": "38ae29f0-295c-45ef-82a5-67dcac4266fd"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "Background": 0,
+        "FontFamily": 1,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "Background": 0,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "Background": 0,
+        "BorderBottom": 0,
+        "BorderTop": 0,
+        "BorderLeft": 0,
+        "BorderRight": 0
+      },
+      {
+        "BorderBottom": 0,
+        "BorderTop": 0,
+        "BorderLeft": 0,
+        "BorderRight": 0
+      },
+      {
+        "FontFamily": 1,
+        "FontWeight": 3,
+        "Formatter": 4,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "FontFamily": 1,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "Background": 0,
+        "FontFamily": 1,
+        "FontSize": 34.666666666666664,
+        "FontWeight": 3,
+        "HorizontalAlignment": 5,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "Background": 6,
+        "BorderBottom": 0,
+        "BorderTop": 0,
+        "BorderLeft": 0,
+        "BorderRight": 0
+      },
+      {
+        "BorderBottom": 0,
+        "BorderTop": 0,
+        "BorderLeft": 0,
+        "BorderRight": null
+      },
+      {
+        "FontFamily": 1,
+        "FontSize": 18.666666666666664,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "FontSize": 18.666666666666664,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "Background": 7,
+        "HorizontalAlignment": 5,
+        "BorderBottom": null,
+        "BorderTop": 0,
+        "BorderLeft": 0,
+        "BorderRight": null
+      },
+      {
+        "BorderBottom": null,
+        "BorderTop": 0,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "BorderBottom": null,
+        "BorderTop": 0,
+        "BorderLeft": null,
+        "BorderRight": 0
+      },
+      {
+        "Background": 7,
+        "BorderBottom": null,
+        "BorderTop": 0,
+        "BorderLeft": 0,
+        "BorderRight": null
+      },
+      {
+        "BorderBottom": 0,
+        "BorderTop": null,
+        "BorderLeft": 0,
+        "BorderRight": null
+      },
+      {
+        "BorderBottom": 0,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "BorderBottom": 0,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": 0
+      },
+      {
+        "Background": 6,
+        "FontFamily": 1,
+        "Formatter": 4,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": 0,
+        "BorderRight": null
+      },
+      {
+        "Background": 6,
+        "FontFamily": 1,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": 0,
+        "BorderRight": null
+      },
+      {
+        "Background": 6,
+        "FontFamily": 1,
+        "BorderBottom": 0,
+        "BorderTop": 0,
+        "BorderLeft": 0,
+        "BorderRight": 0
+      },
+      {
+        "FontFamily": 1,
+        "BorderBottom": 0,
+        "BorderTop": 0,
+        "BorderLeft": 0,
+        "BorderRight": 0
+      },
+      {
+        "Background": 6,
+        "FontFamily": 1,
+        "BorderBottom": 0,
+        "BorderTop": 0,
+        "BorderLeft": 0,
+        "BorderRight": null
+      },
+      {
+        "BorderBottom": 0,
+        "BorderTop": 0,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "FontFamily": 1,
+        "Foreground": 8,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": 0,
+        "BorderRight": null
+      },
+      {
+        "FontFamily": 1,
+        "Foreground": 8,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "FontFamily": 1,
+        "Foreground": 8,
+        "HorizontalAlignment": 9,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "FontFamily": 1,
+        "Foreground": 8,
+        "HorizontalAlignment": 10,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "FontFamily": 1,
+        "Foreground": 8,
+        "HorizontalAlignment": 5,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": 0,
+        "BorderRight": null
+      },
+      {
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": 0
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "#FFFFD7D7",
+        "Body",
+        "black",
+        "Bold",
+        "[AUTO]General",
+        "Center",
+        "#FFFF4E4E",
+        "Background 1 0",
+        "Background 1 -5",
+        "Right",
+        "Left"
+      ],
+      "Borders": [
+        {
+          "Color": 2
+        }
+      ]
+    },
+    "CellStyles": {
+      "2,6": 0,
+      "2,7": 0,
+      "2,8": 0,
+      "2,9": 0,
+      "2,10": 0,
+      "2,11": 0,
+      "2,12": 0,
+      "2,13": 0,
+      "2,14": 0,
+      "2,15": 0,
+      "2,16": 0,
+      "2,17": 0,
+      "2,18": 0,
+      "2,19": 1,
+      "2,21": 2,
+      "2,22": 3,
+      "2,23": 3,
+      "2,24": 2,
+      "2,25": 3,
+      "2,26": 3,
+      "2,27": 2,
+      "2,28": 3,
+      "2,29": 3,
+      "2,31": 4,
+      "2,32": 5,
+      "2,33": 5,
+      "2,34": 5,
+      "2,35": 5,
+      "2,36": 5,
+      "2,37": 5,
+      "2,38": 5,
+      "2,39": 5,
+      "2,40": 4,
+      "2,41": 5,
+      "2,42": 5,
+      "2,43": 5,
+      "2,44": 5,
+      "2,45": 5,
+      "2,46": 5,
+      "2,47": 5,
+      "3,6": 0,
+      "3,7": 6,
+      "3,8": 5,
+      "3,9": 5,
+      "3,10": 5,
+      "3,11": 5,
+      "3,12": 5,
+      "3,13": 5,
+      "3,14": 5,
+      "3,15": 5,
+      "3,16": 5,
+      "3,17": 5,
+      "3,18": 5,
+      "3,19": 1,
+      "3,21": 3,
+      "3,22": 3,
+      "3,23": 3,
+      "3,24": 3,
+      "3,25": 3,
+      "3,26": 3,
+      "3,27": 3,
+      "3,28": 3,
+      "3,29": 3,
+      "3,31": 5,
+      "3,32": 5,
+      "3,33": 5,
+      "3,34": 5,
+      "3,35": 5,
+      "3,36": 5,
+      "3,37": 5,
+      "3,38": 5,
+      "3,39": 5,
+      "3,40": 5,
+      "3,41": 5,
+      "3,42": 5,
+      "3,43": 5,
+      "3,44": 5,
+      "3,45": 5,
+      "3,46": 5,
+      "3,47": 5,
+      "4,6": 0,
+      "4,7": 5,
+      "4,8": 5,
+      "4,9": 5,
+      "4,10": 5,
+      "4,11": 5,
+      "4,12": 5,
+      "4,13": 5,
+      "4,14": 5,
+      "4,15": 5,
+      "4,16": 5,
+      "4,17": 5,
+      "4,18": 5,
+      "4,19": 1,
+      "4,21": 3,
+      "4,22": 3,
+      "4,23": 3,
+      "4,24": 3,
+      "4,25": 3,
+      "4,26": 3,
+      "4,27": 3,
+      "4,28": 3,
+      "4,29": 3,
+      "5,6": 0,
+      "5,7": 5,
+      "5,8": 5,
+      "5,9": 5,
+      "5,10": 5,
+      "5,11": 5,
+      "5,12": 5,
+      "5,13": 5,
+      "5,14": 5,
+      "5,15": 5,
+      "5,16": 5,
+      "5,17": 5,
+      "5,18": 5,
+      "5,19": 1,
+      "6,6": 1,
+      "6,7": 1,
+      "6,8": 1,
+      "6,9": 1,
+      "6,10": 1,
+      "6,11": 1,
+      "6,12": 1,
+      "6,13": 1,
+      "6,14": 1,
+      "6,15": 1,
+      "6,16": 1,
+      "6,17": 1,
+      "6,18": 1,
+      "6,19": 1,
+      "8,2": 7,
+      "8,3": 3,
+      "8,4": 3,
+      "8,5": 3,
+      "8,6": 3,
+      "8,7": 3,
+      "8,8": 3,
+      "8,9": 3,
+      "8,10": 3,
+      "8,11": 7,
+      "8,12": 3,
+      "8,13": 3,
+      "8,14": 3,
+      "8,15": 3,
+      "8,16": 3,
+      "8,17": 3,
+      "8,18": 3,
+      "8,19": 3,
+      "8,20": 3,
+      "8,21": 3,
+      "8,22": 3,
+      "8,23": 3,
+      "8,24": 3,
+      "8,25": 8,
+      "8,26": 7,
+      "8,27": 3,
+      "8,28": 3,
+      "8,29": 3,
+      "8,30": 5,
+      "8,31": 9,
+      "8,36": 10,
+      "8,37": 9,
+      "8,38": 5,
+      "8,39": 5,
+      "8,40": 5,
+      "8,41": 5,
+      "8,42": 9,
+      "8,43": 9,
+      "8,44": 5,
+      "8,45": 5,
+      "8,46": 5,
+      "8,47": 5,
+      "9,2": 11,
+      "9,3": 12,
+      "9,4": 12,
+      "9,5": 12,
+      "9,6": 12,
+      "9,7": 12,
+      "9,8": 12,
+      "9,9": 12,
+      "9,10": 13,
+      "9,11": 11,
+      "9,12": 12,
+      "9,13": 12,
+      "9,14": 12,
+      "9,15": 12,
+      "9,16": 12,
+      "9,17": 12,
+      "9,18": 12,
+      "9,19": 12,
+      "9,20": 12,
+      "9,21": 12,
+      "9,22": 12,
+      "9,23": 12,
+      "9,24": 12,
+      "9,25": 12,
+      "9,26": 14,
+      "9,27": 12,
+      "9,28": 12,
+      "9,29": 13,
+      "9,30": 5,
+      "9,36": 10,
+      "9,37": 5,
+      "9,38": 5,
+      "9,39": 5,
+      "9,40": 5,
+      "9,41": 5,
+      "9,42": 9,
+      "9,43": 5,
+      "9,44": 5,
+      "9,45": 5,
+      "9,46": 5,
+      "9,47": 5,
+      "10,2": 15,
+      "10,3": 16,
+      "10,4": 16,
+      "10,5": 16,
+      "10,6": 16,
+      "10,7": 16,
+      "10,8": 16,
+      "10,9": 16,
+      "10,10": 17,
+      "10,11": 15,
+      "10,12": 16,
+      "10,13": 16,
+      "10,14": 16,
+      "10,15": 16,
+      "10,16": 16,
+      "10,17": 16,
+      "10,18": 16,
+      "10,19": 16,
+      "10,20": 16,
+      "10,21": 16,
+      "10,22": 16,
+      "10,23": 16,
+      "10,24": 16,
+      "10,25": 16,
+      "10,26": 15,
+      "10,27": 16,
+      "10,28": 16,
+      "10,29": 17,
+      "10,30": 5,
+      "10,36": 10,
+      "10,37": 5,
+      "10,38": 5,
+      "10,39": 5,
+      "10,40": 5,
+      "10,41": 5,
+      "10,42": 9,
+      "10,43": 5,
+      "10,44": 5,
+      "10,45": 5,
+      "10,46": 5,
+      "10,47": 5,
+      "11,30": 5,
+      "11,31": 5,
+      "11,32": 5,
+      "11,33": 5,
+      "11,37": 5,
+      "11,38": 5,
+      "11,39": 5,
+      "11,40": 5,
+      "11,41": 5,
+      "11,42": 5,
+      "11,43": 5,
+      "11,44": 5,
+      "11,45": 5,
+      "13,2": 18,
+      "13,3": 5,
+      "13,4": 5,
+      "13,5": 5,
+      "13,6": 5,
+      "13,7": 5,
+      "13,8": 5,
+      "13,9": 5,
+      "13,10": 5,
+      "13,11": 18,
+      "13,12": 5,
+      "13,13": 5,
+      "13,14": 5,
+      "13,15": 5,
+      "13,16": 5,
+      "13,17": 5,
+      "13,18": 5,
+      "13,19": 5,
+      "13,20": 5,
+      "13,21": 5,
+      "13,22": 5,
+      "13,23": 19,
+      "13,24": 5,
+      "13,25": 5,
+      "13,26": 5,
+      "13,27": 5,
+      "13,28": 5,
+      "13,29": 5,
+      "13,30": 5,
+      "13,31": 5,
+      "13,32": 5,
+      "13,33": 5,
+      "13,34": 5,
+      "13,35": 20,
+      "13,36": 21,
+      "13,37": 21,
+      "13,38": 20,
+      "13,39": 21,
+      "13,40": 19,
+      "13,41": 5,
+      "13,42": 5,
+      "13,43": 5,
+      "13,44": 5,
+      "13,45": 5,
+      "13,46": 5,
+      "13,47": 19,
+      "13,48": 5,
+      "13,49": 5,
+      "13,50": 5,
+      "13,51": 5,
+      "13,52": 5,
+      "13,53": 5,
+      "13,54": 19,
+      "13,55": 5,
+      "13,56": 5,
+      "13,57": 5,
+      "13,58": 5,
+      "13,59": 5,
+      "13,60": 5,
+      "13,61": 19,
+      "13,62": 5,
+      "13,63": 5,
+      "13,64": 5,
+      "13,65": 5,
+      "13,66": 5,
+      "13,67": 5,
+      "13,68": 5,
+      "13,69": 5,
+      "13,70": 5,
+      "13,71": 20,
+      "13,72": 21,
+      "13,73": 21,
+      "13,74": 21,
+      "13,75": 19,
+      "13,76": 5,
+      "13,77": 5,
+      "13,78": 5,
+      "13,79": 5,
+      "13,80": 5,
+      "13,81": 5,
+      "13,82": 22,
+      "13,83": 23,
+      "13,84": 23,
+      "13,85": 23,
+      "14,2": 24,
+      "14,3": 5,
+      "14,4": 5,
+      "14,5": 5,
+      "14,6": 5,
+      "14,7": 5,
+      "14,8": 5,
+      "14,9": 5,
+      "14,10": 5,
+      "14,11": 25,
+      "14,12": 5,
+      "14,13": 5,
+      "14,14": 5,
+      "14,15": 5,
+      "14,16": 5,
+      "14,17": 5,
+      "14,18": 5,
+      "14,19": 5,
+      "14,20": 5,
+      "14,21": 5,
+      "14,22": 5,
+      "14,23": 25,
+      "14,24": 5,
+      "14,25": 5,
+      "14,26": 5,
+      "14,27": 5,
+      "14,28": 5,
+      "14,29": 5,
+      "14,30": 5,
+      "14,31": 5,
+      "14,32": 5,
+      "14,33": 5,
+      "14,34": 5,
+      "14,35": 26,
+      "14,36": 5,
+      "14,37": 5,
+      "14,38": 27,
+      "14,39": 5,
+      "14,40": 25,
+      "14,41": 5,
+      "14,42": 5,
+      "14,43": 5,
+      "14,44": 5,
+      "14,45": 5,
+      "14,46": 5,
+      "14,47": 28,
+      "14,48": 5,
+      "14,49": 5,
+      "14,50": 5,
+      "14,51": 5,
+      "14,52": 5,
+      "14,53": 5,
+      "14,54": 25,
+      "14,55": 5,
+      "14,56": 5,
+      "14,57": 5,
+      "14,58": 5,
+      "14,59": 5,
+      "14,60": 5,
+      "14,61": 25,
+      "14,62": 5,
+      "14,63": 5,
+      "14,64": 5,
+      "14,65": 5,
+      "14,66": 5,
+      "14,67": 5,
+      "14,68": 5,
+      "14,69": 5,
+      "14,70": 5,
+      "14,71": 25,
+      "14,72": 5,
+      "14,73": 5,
+      "14,74": 5,
+      "14,75": 25,
+      "14,76": 5,
+      "14,77": 5,
+      "14,78": 5,
+      "14,79": 5,
+      "14,80": 5,
+      "14,81": 5,
+      "14,82": 25,
+      "15,1": 29,
+      "15,55": 30,
+      "16,1": 29,
+      "16,55": 30,
+      "17,1": 29,
+      "17,55": 30,
+      "18,1": 29,
+      "18,55": 30,
+      "19,1": 29,
+      "19,55": 30,
+      "20,1": 29,
+      "20,55": 30,
+      "21,1": 29,
+      "21,55": 30,
+      "22,1": 29,
+      "22,55": 30,
+      "23,1": 29,
+      "23,55": 30,
+      "24,1": 29,
+      "24,55": 30,
+      "25,1": 29,
+      "25,55": 30,
+      "26,1": 29,
+      "26,55": 30,
+      "27,1": 29,
+      "27,55": 30,
+      "28,1": 29,
+      "28,55": 30,
+      "29,1": 29,
+      "29,55": 30,
+      "30,1": 29,
+      "30,55": 30,
+      "31,1": 29,
+      "31,55": 30,
+      "32,1": 29,
+      "32,55": 30,
+      "33,1": 29,
+      "33,55": 30,
+      "34,1": 29,
+      "34,55": 30,
+      "35,1": 29,
+      "35,55": 30,
+      "36,1": 29,
+      "36,55": 30,
+      "37,1": 29,
+      "37,55": 30,
+      "38,1": 29,
+      "38,55": 30,
+      "39,1": 29,
+      "39,55": 30,
+      "40,1": 29,
+      "40,55": 30,
+      "41,1": 15,
+      "41,2": 16,
+      "41,3": 16,
+      "41,4": 16,
+      "41,5": 16,
+      "41,6": 16,
+      "41,7": 16,
+      "41,8": 16,
+      "41,9": 16,
+      "41,10": 16,
+      "41,11": 16,
+      "41,12": 16,
+      "41,13": 16,
+      "41,14": 16,
+      "41,15": 16,
+      "41,16": 16,
+      "41,17": 16,
+      "41,18": 16,
+      "41,19": 16,
+      "41,20": 16,
+      "41,21": 16,
+      "41,22": 16,
+      "41,23": 16,
+      "41,24": 16,
+      "41,25": 16,
+      "41,26": 16,
+      "41,27": 16,
+      "41,28": 16,
+      "41,29": 16,
+      "41,30": 16,
+      "41,31": 16,
+      "41,32": 16,
+      "41,33": 16,
+      "41,34": 16,
+      "41,35": 16,
+      "41,36": 16,
+      "41,37": 16,
+      "41,38": 16,
+      "41,39": 16,
+      "41,40": 16,
+      "41,41": 16,
+      "41,42": 16,
+      "41,43": 16,
+      "41,44": 16,
+      "41,45": 16,
+      "41,46": 16,
+      "41,47": 16,
+      "41,48": 16,
+      "41,49": 16,
+      "41,50": 16,
+      "41,51": 16,
+      "41,52": 16,
+      "41,53": 16,
+      "41,54": 16,
+      "41,55": 17
+    },
+    "SheetStyle": {
+      "FontFamily": 1,
+      "BorderBottom": null,
+      "BorderTop": null,
+      "BorderLeft": null,
+      "BorderRight": null
+    }
+  },
+  "Spans": [
+    "2,21,3,3",
+    "2,24,3,3",
+    "2,27,3,3",
+    "2,31,2,8",
+    "2,40,2,8",
+    "3,7,3,12",
+    "8,2,1,9",
+    "8,11,1,15",
+    "8,26,1,4",
+    "8,31,3,5",
+    "8,37,3,5",
+    "8,43,3,5",
+    "9,2,2,9",
+    "9,11,2,15",
+    "9,26,2,4",
+    "13,2,1,9",
+    "13,11,1,12",
+    "13,23,1,12",
+    "13,35,1,3",
+    "13,38,1,2",
+    "13,40,1,7",
+    "13,47,1,7",
+    "13,54,1,7",
+    "13,61,1,10",
+    "13,71,1,4",
+    "13,75,1,7",
+    "13,82,1,4",
+    "14,2,1,9",
+    "14,11,1,12",
+    "14,23,1,12",
+    "14,35,1,3",
+    "14,38,1,2",
+    "14,40,1,7",
+    "14,47,1,7",
+    "14,54,1,7",
+    "14,61,1,10",
+    "14,71,1,4",
+    "14,75,1,7",
+    "14,82,1,4",
+    "15,1,27,85"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "PageLoadedCommandList": [
+      {
+        "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+        "TargetTableName": "ymia_v_kuradashi_buhin",
+        "SqlCondition": {
+          "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+          "SubConditions": [
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "ymia_v_kuradashi_buhin",
+                "ColumnName": "製番",
+                "GUID": "157b2368-8342-48f7-b40e-227f5e07d522"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=ひもつき品ページ!C10"
+              }
+            },
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "ymia_v_kuradashi_buhin",
+                "ColumnName": "区分名称",
+                "GUID": "85308b2e-dee2-4ad6-9661-44838cb81cb7"
+              },
+              "Value": "ひもつき品"
+            }
+          ]
+        },
+        "ID": "b59e15e2785545d78c81beea2806d042"
+      },
+      {
+        "$type": "Forguncy.Model.SortCommand, ServerDesignerCommon",
+        "ListViewName": "リストビュー1",
+        "OrderByCondition": {
+          "OrderByColumns": [
+            {
+              "ColumnBindingInfo": {
+                "TableName": "ymia_v_kuradashi_buhin",
+                "ColumnName": "倉出工程",
+                "GUID": "e2bbf5dd-c1e8-442f-98da-b94da6d43691"
+              },
+              "Order": 0
+            }
+          ]
+        },
+        "ID": "3ebd67508cb74a41a030f98769d8dca2"
+      }
+    ],
+    "PermissionData": {
+      "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionData, Forguncy.RbacPermission.Core",
+      "permissionResource": {
+        "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionResource, Forguncy.RbacPermission.Core"
+      },
+      "permissionBindings": [
+        {
+          "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionBinding, Forguncy.RbacPermission.Core",
+          "roleNames": [
+            "FGC_LoginUser"
+          ]
+        }
+      ]
+    },
+    "RowBreakLines": [],
+    "RepeatRangeSettings": []
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  },
+  "BackgroundPictures": [
+    {
+      "FitToBrowserWidth": true,
+      "FitToBrowserHeight": true,
+      "Repeat": true,
+      "Name": "37cde151-6550-4cc2-804c-e7ad82628cdd",
+      "DisplayName": "背景画像1",
+      "ForguncyPictureName": "RepeatBackground/Sources/20.png",
+      "ForguncyPictureSourceType": 3,
+      "Stretch": 0,
+      "StyleInfo": {
+        "Fill": null
+      },
+      "IsAutomaticFill": false,
+      "Size": "31.99599838256836,29.329666137695312"
+    }
+  ]
+}//+t9bjAMKaUVs9CnBNI9R1HV/SerK7U6hEvEFf0ngs5RDq5MxinzPSS/dyE21ZQUAWExbSRjUJZuH3uTNJPMsHCZobOvnrv1YDMdXA7u9pUNCzAw3zG7dQie8nLINV7fCAnm6/XJ4MoDoq3OC4MmG7DPVAh9OPZAA2wOVVIhhlmRb3ajQfZIGk7FjayxlcqyfJhU03vgOIljD/vzxeseKhTlCF7Hduxr22akKTXIiJEWsuJktBN9J2xwdhg0ZmY5Z1dWQ3rf60e4RJz0MsTH6yeqoW3OhdLAqnjfSJLU0HY8fTDGxK0UKe5etYlybvg2N5+8uK1I5xdFD/3AsA3W3z4if/OZhK7Ctzdz9cICOf2Eij8lsA7YzQr8ZBQzX80B+A/+x2PMjPpypRukhIGAA5vxDHb1vmqJtdEpDacaNCRVZkyDpNrmyTpMwd4c92dqyw0lVmZ1ccUFhtDUQGOpnDQclWjCzoxejkoDEPvlcKvF2HUGkJhnal0qklqKcLCjIzEOzlvFxN6tNgwsY5P0PYWWjDEa0HyopIB3KvA+oFSKsoppVFM0T5blYfZ92Snc96Fc8848lhSfx6Gi6gFG/oQOJ0BveHCq6D11W4Y9luvH1gjFJlQtGE1IUoiSko/sWjBAVeCnDWjbpapd5Z+3L4bgzZOcuweUDTtBGv1kzOzlG6II/yLaV/OT8CN8DC7av556b9SjpTJRhCX7hNfMHm7eowjRlvVb2OpIo5cL7R8VXOkW8UmJ+vwkKtHUy9qtMFJ0vJuAwm+aCxzwDSR0ivbIPVYxEir7vYpucJbJudG88AcrTmzSUGEPjJ0B6oKFrOxF2eWD+Ezr69LA2PKfyY5UNlj6hzXcsa7NPdo4WJXmgdbY5jWozhKR90uRG8o5pfz2aZMMHmZux0i7dO8oX1A==|920
