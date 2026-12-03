@@ -213,7 +213,17 @@
   },
   {
     "ModuleName": "PageReport/倉出しメニュー（在庫品）",
-    "ModuleType": 17
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\ME023221",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-03T09:19:59.3916678+09:00",
+    "ModuleType": 17,
+    "ToRemoveFiles": [
+      "Reports\\部品倉出メニュー\\倉出しメニュー（在庫品）.json",
+      "Reports\\部品倉出メニュー\\倉出しメニュー（在庫品）.rdlx"
+    ]
   },
   {
     "ModuleName": "PageReport/倉出しメニュー（在庫品※バックアップレポート）",
