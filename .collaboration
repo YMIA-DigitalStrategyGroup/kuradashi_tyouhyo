@@ -141,7 +141,17 @@
   },
   {
     "ModuleName": "PCPage/倉出情報一覧",
-    "ModuleType": 1
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-03T15:39:51.78397+09:00",
+    "ModuleType": 1,
+    "ToRemoveFiles": [
+      "Pages\\部品倉出メニュー\\倉出情報一覧.json",
+      "Pages\\部品倉出メニュー\\倉出情報一覧.rd"
+    ]
   },
   {
     "ModuleName": "PCPage/生産進捗一覧",
