@@ -344,7 +344,10 @@
             "SerializeProperty": "=在庫品ページ!C10"
           }
         },
-        "TopCondition": null,
+        "TopCondition": {
+          "$type": "ForguncyDataAccess.TopCESqlCondition, ForguncyDataAccess",
+          "TopCount": 100
+        },
         "TableLoadOnDemandInfo": {
           "IsEnabled": true
         },
@@ -3572,4 +3575,4 @@
       "Size": "31.99599838256836,29.329666137695312"
     }
   ]
-}//ADmnzDI+S6TgrsxZKL9+1iQAYAibgcPwkdKHqA1X3DmPozDKYTujQe2lITcZHwlHUT7/e4JBRmbCCowXjjK+JAFR44LZLUuebyD5MUw3vwd92AaZbpbks+f2HCYdDaCMK8MAy+u2+jd4kggUJ2ZklOne0IspDKhTxSlmJsKxuuQneIhh3uVWlLOqKZbeM/KRfiqwqowdyfqoJmE0aQ6mEuQ4S7WsYtb/QsRQmZUJzMyfpsVIGyz5uyGso9HJkdmjCsYW4KjGtY4XXsdDowv+I80hy1DK4nLbpbWYsua6Y+1pjUYKZdEmUD7Ge2IACP6RHqIiml2m/+An5YJi0LpqRECwqlux1wZY8Xhi9tZ/f/WRbm9vt7nuIy9I3AHYTaDWPlo8oCDfs49xzYEY53trcfTOmrfTYhDQaAYy98zbK+F0zag9oHeOzR1emCdQiehcBtH/xtaPKr+zgbAikiOvcJ/gBkfaO7jJC9+bshABLh91JRTNHYJR8f9wyhLTZlgVRCVPcKD37UKdEFuX49RX1PXsnF3CJTkg0OWK4OQdPAXClv75cphd6Y1m4z3H5W+H6j4PKpPMCiQs4bM1b9DO7Vu1grEeGlFVgQTSyrPeVvgNCH7Oqjkd0usDruMUW1Mja5lf9kIv1OIsXvCjAg7kdTNQkiMJQBkBJuYX807vxB2bY2sjRryqF83a+Duq0LTLLU6PCuA/sVzjTnnJVc80tCjK+UrT+pAc2mS5bUk4XzS5r9px+aCDcboY4XTTcF2bMwJw/wekXUioqCJMTSm1CQElrjxVPOrmDTAeW0h4xNEerbEwxLjVNXaKPd1ef26scTLho/2Ci5Awi00bF9IYTdVlNpgY/DAwpzfARseK3xEb55S/OBxZhFJylf23aGMIFVBVI41C29A+1qcRQbkKqg==|920
+}//yzzRfUFTsH4PWlP0FMJMGxSzkNmgiQPbbTX2C7XiygBM83Ik2jARipUOf3Stqye9o9sCgNm98tJF96yTMIcfb5acoNE4hPpyUoLal9cKJhXj1J2pIkV7bHx9D/CwwlZEqRpD/oBa81KCw2OmVUp3yDq78Wkl6jzvO9MUzu9NNl7uncrJiOhwq3w/bPG6qf7sUX9dpmjPDKh9J7XQP9GnKbP38AZ5MndBk0KvMaWdw3wVrXSub80e/6/weOAOSHpQO43E0crZkX08DKkAhXMdnhKV9JEMMsPJbvWlhWmxAJDwxfnid8i5Df6MmWXoVyZBGpovtFEdVxI1apoioJugjta9MJ2NG0+/odpqHKUZhF3phi7/HohvaBwhyNNV+TKFsCx5I5or1vw2zW/vMVG8Q1sqzx2ZaYAPRPIuygPWXEWNqJIuqVfEvoRu6lu61zLAy6IHPBGxlbFozPny4eA/HpJEhKx6oEo51arQnYZDn53SQqAXXVg+6umZqOJOELKnz6xsu69gAercD5GWV8e+gd4jhPLN9RGOv9xm7zwL+q24nTg6wpKpS27xn2NXoRpyakJj78MfvPVcj252gG/7vBIC4lRpKFaYhaoK5iZiTDjK7z6OQni+bKfoPsjUFF9BUPobRjp7R2Hvmi94iIasssu71/bIkEGIqehaZb0ZpmOh9fMek8JAksnRWF8dYkN1iF/z0Pe7XO/isQEd97CJ5oItJJN+CMvRFN8cABFkj5eiWJzx8j6oLo14n4+kDnhMD6V+VsnhyMMK5rAeqjY0KKoa+ERXdpOKiFB7AVb51xfDXrOXCbC6TjXluJWnw4gTs0Y6GV/FIzhXE5XptG6mrGbjTqWknJa2nkMrFScDAbryMCZ7z8ryZbAZiO+SuIisD/8qGga6tNtOyGae6j9NLg==|920

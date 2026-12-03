@@ -116,6 +116,18 @@
         "ColumnIndex": 1,
         "RowCount": 30,
         "ColumnCount": 12,
+        "OrderByCondition": {
+          "OrderByColumns": [
+            {
+              "ColumnBindingInfo": {
+                "TableName": "tjuchu",
+                "ColumnName": "JUCHU_NBR",
+                "GUID": "22b32f8c-726a-4c1f-88f3-6f4155b459f9"
+              },
+              "Order": 1
+            }
+          ]
+        },
         "TopCondition": {
           "$type": "ForguncyDataAccess.TopCESqlCondition, ForguncyDataAccess",
           "TopCount": 100
@@ -165,7 +177,8 @@
                 }
               }
             ],
-            "DeleteCachedQuery": true
+            "DeleteCachedQuery": true,
+            "LoadBindingDataOption": 1
           }
         ],
         "Text": "在庫品",
@@ -196,7 +209,8 @@
                 }
               }
             ],
-            "DeleteCachedQuery": true
+            "DeleteCachedQuery": true,
+            "LoadBindingDataOption": 1
           }
         ],
         "Text": "ひもつき品",
@@ -1144,4 +1158,4 @@
       "Size": "31.99599838256836,29.329666137695312"
     }
   ]
-}//OA57sjY2BpgezoVsp2H2Tlpsf3XKN6nlNOQMs0U/AvhTRQymafzRjWh3fgBwa+1AM44QNQ3bI/G4FHvpcnWfhJeGkf5SdcW6DTCB0K6cciDkcYeabjSKMCWofCfOGSGQuyQyF7GmXYQl8u8MXbFeD8dQ44dcqMsqgFjxVMkF/gWJqgqiv7Ju5w5F8hS+37D+OpPNcaKMJZ7Hf1FGMrf+RXkRhH1G94cOG8GsXnyVEcrs41tItYn1pg+X4mqUCFKp/dGptqNQagZyZ6NK1l7yYw/sgI1WbmtIre+mj3/dmsVh/QM8NqlmZEmhmgJDe1yqAinb3aaSvo28WE2MirxZTVaTWZV8hJdQXHnwj/0BtrtOXCO3WEfNvcP6NXdwx0Foitnu77BcecXk+xyKSOS0AFOTJ02DAddzzGKcdtPRmQqpBI/EIhbohRfXhNHmDo6LiZc4h9CMd/Zr4752fp8ZnyZu+XDJwyhr4KQEmKNyxXiJpZ+DXHqS078dIY97DS+v+k/VGLUcSCCsTAEhSUeqAtu0EowB26sY1bBuQeduwqpble96DlDiZBOqBCgw+5SgzO+Rf+nnJ3FFWvhtN/fQVhA+805HhJ6a2rDO4x9B1tifb2fhGRouO83DqdRIfGC3pdK8SkjdpDyCuJ6ccISo+q290m23m4IZz5G+Pg/rTp74RSyRZtPYXDrheiPDH+aeVuJNmlBNYjnB1bfrMcAxlW3xa7J4he7YsO7o0aNZRi834zkG4K79mGmGQcmqoRYBPa/IKozqa+awZKe1TeoTWRI8Lfs+chcFvOBO9IdGFveMJJDXfauR1W764IknZ7g96Sm24nvihYRc2bfxW6J7LtH+BAN4xJIll+drq/rXyfwdSgTjgIJ1D/CyZh1bTgcAaARj82+noSGFOIYIR1OOCQ==|920
+}//Rm1fTMUlBuHXopS8BXuc0EP1C+z4A2uPqUalYOORblDZgkXAYzuwD9tcis9oaQsGGrciBIaNiqO/Thb48iBDXjX61fJPJJvFXvlRQezNKXLYEcxBztoQtPKZKvkjGdfHzaBnzSTB/AGk0EB7ruHD28XSFIxN7FzKj99EHtxjoHG3AwcbzuRT26ThuayG4ZcRFsrXMab5WAYlPB7pdj9Lz4hZrJYVgkUxTaS6qdb4aUJ3uI8Fhd18kShTxo9o4f1aaNDYqSh3VDfd+cWoezMXj5ZJcWtZQzZK8W+q6EvZrOKIrihRwTswq58KUsrbRk03bKbcF7731Ivhzi7chLoKOSwDnw9ytx1A92iUhLD8yTgHe+V+UlDGZt+VAsGRBC9dBLIhfSreGv0eE3eLMClQB0mdDEHNg9n8oYFdnBw0fkVCMfILAJzXYHsjGGQKURetUei5R60po6/1rRxOb1kA+TvVw50Fun16S9RQCFHktshPy6CZl9/fhnYOPIRPyrZk1pOM2YvAG+nSwUaH4EwnPH2n6jf3tAkMr+Z6FDumXHUBMRvgJUqnnrb0skcGTUrlX6i4BZOqJa5Q36UWWLicP5v+XFUKk46mKQJgjxeLman1Sjvvowxs0ggxqhan1jPURCjnaNWbfSfO7oYLVNP06hw9fl0WkEr4H7ISnmkwQ26lub/g2golM5EstoThrXI0Fgh9vEWnKgIN6EhNWbjfFFoO5BAZSz5B714ENZwfwC5WJchjbtTEAHjt8qCgCcXUMd3UDq2I5pyfs50y7R/EesLbLM7buU4oWrtkqarGkWch8EudAavmVbREfgPAYYFjjWeTHtNHDOiRcqIcLVJ2AQDVqlYp/Lv79s+O7hc6roHjURd4vsA3vbvqT5gxVKUcKe/G2ea9LGsa0I3qHJGgtg==|920
