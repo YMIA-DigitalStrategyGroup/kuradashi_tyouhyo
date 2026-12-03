@@ -1438,6 +1438,64 @@
         "date-time",
         "string"
       ]
+    },
+    {
+      "Name": "倉出工程名_ひもつき品",
+      "GUID": "24cd5786-b71c-48f3-9afd-51bf04ab7773",
+      "DataSourceSetting": {
+        "TableName": "ymia_v_kuradashi_kotei_select",
+        "BindingInfos": [
+          {
+            "GUID": "aaab8090-5d11-4fd5-969d-12a56a79df86",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_kotei_select",
+              "ColumnName": "製番",
+              "GUID": "494c156a-5cf4-4b27-bc98-329160ecd9a2"
+            },
+            "ColumnName": "製番"
+          },
+          {
+            "GUID": "7a8aa073-3d30-4ce6-8b91-e32997ea807c",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_kotei_select",
+              "ColumnName": "倉出工程コード",
+              "GUID": "2eff7d0c-6f68-47f5-8c21-0601c9341cd0"
+            },
+            "ColumnName": "倉出工程コード"
+          },
+          {
+            "GUID": "86b52d41-7335-4688-9a98-70aaf569224c",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_kotei_select",
+              "ColumnName": "倉出工程名",
+              "GUID": "b7e178f0-a3d3-4e1e-981f-b9ba4961ddeb"
+            },
+            "ColumnName": "倉出工程名"
+          }
+        ],
+        "SqlCondition": {
+          "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+          "ColumnBindingInfo": {
+            "TableName": "ymia_v_kuradashi_kotei_select",
+            "ColumnName": "製番",
+            "GUID": "8655e3c8-3103-4881-aea8-773acad07ce7"
+          },
+          "Value": {
+            "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+            "SerializeProperty": "=工事No"
+          }
+        }
+      },
+      "ReportDataSourceParams": [
+        {
+          "Name": "工事No"
+        }
+      ],
+      "ColumnsType": [
+        "string",
+        "string",
+        "string"
+      ]
     }
   ],
   "PermissionData": {

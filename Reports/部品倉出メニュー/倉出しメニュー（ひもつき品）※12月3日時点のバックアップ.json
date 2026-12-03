@@ -1,0 +1,1465 @@
+{
+  "Name": "倉出しメニュー（ひもつき品）※12月3日時点のバックアップ",
+  "DataSources": [
+    {
+      "Name": "ひもつき品明細",
+      "GUID": "def82091-3095-4cf2-adb5-4a1ed13fe42c",
+      "DataSourceSetting": {
+        "TableName": "ymia_v_kuradashi_buhin",
+        "BindingInfos": [
+          {
+            "GUID": "0a95d722-ded4-4ee5-9d94-9ff5a96bed58",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "製番",
+              "GUID": "aee00b47-1048-41c2-aa0f-8ac8b0c6b2bc"
+            },
+            "ColumnName": "製番"
+          },
+          {
+            "GUID": "fb1438d1-7438-479d-b503-930e6566e916",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "倉出品番",
+              "GUID": "b3e6c564-6edc-4a58-900e-2ec59a14dd21"
+            },
+            "ColumnName": "倉出品番"
+          },
+          {
+            "GUID": "8de2bae3-a346-4fce-b55e-708827a06773",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "品名",
+              "GUID": "a8c4f3ab-545e-43f8-87d8-3e1758cc5e93"
+            },
+            "ColumnName": "品名"
+          },
+          {
+            "GUID": "805963f7-687a-40a5-891f-08809f90ee6e",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "規格・寸法",
+              "GUID": "8ef9fdce-0389-4c8f-bae9-1b47be9ddb7a"
+            },
+            "ColumnName": "規格_寸法"
+          },
+          {
+            "GUID": "209efc57-1a3d-4067-829a-c70585e88cd6",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "倉出工程",
+              "GUID": "756a9283-83a1-4cbe-ad57-194a0d10c6b6"
+            },
+            "ColumnName": "倉出工程"
+          },
+          {
+            "GUID": "0117d735-7541-441f-a709-8fdb4ce172b8",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "倉出工程",
+              "GUID": "9041e1f6-dbbb-4f75-a4b0-3a082e708df1",
+              "RelationBinding": {
+                "RelatedTable": "ymia_v_kuradashi_kotei_select",
+                "RelatedColumn": "倉出工程コード",
+                "DisplayColumn": "倉出工程名"
+              }
+            },
+            "ColumnName": "倉出工程名"
+          },
+          {
+            "GUID": "3cf32c7f-2b03-411e-8d78-c1ec040e0df0",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "伝票番号",
+              "GUID": "774b3a63-eaff-48f0-88f8-01fdf467fb76"
+            },
+            "ColumnName": "伝票番号"
+          },
+          {
+            "GUID": "a4ed589f-3d36-4b04-b860-1909fca7d7e2",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "倉出予定日",
+              "GUID": "4e730d04-e657-4249-9313-c5a49291a38a"
+            },
+            "ColumnName": "倉出予定日"
+          },
+          {
+            "GUID": "a1a23cc7-dd03-4f07-99a5-1dcac8f3ced7",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "倉出4日前",
+              "GUID": "5923bd74-855f-4ab3-ab8b-b92b5dad32ec"
+            },
+            "ColumnName": "倉出4日前"
+          },
+          {
+            "GUID": "79148485-fe30-4ce7-b34f-0830acbb36ea",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "予定数量",
+              "GUID": "ddb95bdb-b308-4a67-9830-bfc462afd8a8"
+            },
+            "ColumnName": "予定数量"
+          },
+          {
+            "GUID": "d7db7105-2067-468e-a027-4f0b7f8799c8",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "単位",
+              "GUID": "b78ea367-e1e6-4bf0-b479-4051b2be08c8"
+            },
+            "ColumnName": "単位"
+          },
+          {
+            "GUID": "0f01817a-6678-4342-beb8-b01c917622d0",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "ロケーション（棚番）",
+              "GUID": "33da3f8e-c224-4df8-9a3e-c1888b024da0"
+            },
+            "ColumnName": "ロケーション_棚番_"
+          },
+          {
+            "GUID": "1bc32f14-4e5b-49c4-b94f-820b666c783f",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "購買区分",
+              "GUID": "a4307767-5bfe-4694-9af2-1d234bf2eb8b"
+            },
+            "ColumnName": "購買区分"
+          },
+          {
+            "GUID": "8b2b2cdb-6c5e-41ca-8967-00e119f585ba",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "取引先コード",
+              "GUID": "5af27918-70c6-4984-a259-17db8835d911"
+            },
+            "ColumnName": "取引先コード"
+          },
+          {
+            "GUID": "b5bfa332-b7e0-4bb1-9b28-7bde84527040",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "取引先コード",
+              "GUID": "b70f61f2-e244-40b9-931c-6f1f0398e60f",
+              "RelationBinding": {
+                "RelatedTable": "mtorihiki",
+                "RelatedColumn": "TORIHIKISAKI_CODE",
+                "DisplayColumn": "TORIHIKISAKI_NAME"
+              }
+            },
+            "ColumnName": "TORIHIKISAKI_NAME"
+          },
+          {
+            "GUID": "2efa683a-26fb-46d2-804f-e8f5cda79dee",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "区分名称",
+              "GUID": "e18b68b0-4272-474d-8382-21a5a36f2f72"
+            },
+            "ColumnName": "区分名称"
+          },
+          {
+            "GUID": "90ffeae8-bf70-44f1-9c99-808b8c111321",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "在庫管理区分",
+              "GUID": "5c8dafc6-d967-4f6b-ae7f-6c464fdce8a1"
+            },
+            "ColumnName": "在庫管理区分"
+          },
+          {
+            "GUID": "f76868d7-4f22-4b20-8fe5-2ee097843f37",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "納期",
+              "GUID": "524d382f-5416-4451-bc40-ba3b6071298e"
+            },
+            "ColumnName": "納期"
+          },
+          {
+            "GUID": "73024a1a-666a-4054-9776-0c55a4e34c89",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "受入日",
+              "GUID": "4be0894e-4dcf-4778-9ce5-631188e70d60"
+            },
+            "ColumnName": "受入日"
+          }
+        ],
+        "SqlCondition": {
+          "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+          "SubConditions": [
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "ymia_v_kuradashi_buhin",
+                "ColumnName": "製番",
+                "GUID": "f9f3c350-deeb-48e8-bc95-a45251b979ad"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=工事No"
+              }
+            },
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "ymia_v_kuradashi_buhin",
+                "ColumnName": "区分名称",
+                "GUID": "a91ce630-92ef-4e81-ad3a-4a8b68b0cfc4"
+              },
+              "Value": "ひもつき品"
+            },
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "ymia_v_kuradashi_buhin",
+                "ColumnName": "倉出工程",
+                "GUID": "06582bda-91ab-486f-a9f8-2b74ffdfb8fc"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=倉出工程"
+              }
+            }
+          ]
+        }
+      },
+      "ReportDataSourceParams": [
+        {
+          "Name": "工事No"
+        },
+        {
+          "Name": "在庫管理区分"
+        },
+        {
+          "Name": "倉出工程"
+        }
+      ],
+      "ColumnsType": [
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "number",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "integer",
+        "date-time",
+        "date-time"
+      ]
+    },
+    {
+      "Name": "受注テーブル_ひもつき品_",
+      "GUID": "897ca609-5478-4d76-86ef-b1cc02478035",
+      "DataSourceSetting": {
+        "TableName": "tjuchu",
+        "BindingInfos": [
+          {
+            "GUID": "ab50ca51-63a4-4960-9456-4712fb8297a4",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHAIN_CODE",
+              "GUID": "3110ec7f-ac07-4b99-8538-cb0c343d94e4"
+            },
+            "ColumnName": "SHAIN_CODE"
+          },
+          {
+            "GUID": "7dd61efa-6d31-4465-9d63-730ca216659d",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KANRI_NBR",
+              "GUID": "8bfa0f82-ad43-4c31-b23d-f330e8d2c6a5"
+            },
+            "ColumnName": "KANRI_NBR"
+          },
+          {
+            "GUID": "0fbb8794-2c40-450b-802a-34246a5a22ce",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "JUCHU_NBR",
+              "GUID": "875cea56-c4ef-4a23-80d5-c5148f8cb7c3"
+            },
+            "ColumnName": "JUCHU_NBR"
+          },
+          {
+            "GUID": "ed2ab8dc-2414-489e-bb8d-37ac05dce982",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "JUCHU_NBR_REF",
+              "GUID": "2ac06cb2-b6dc-43b3-b064-15562381995e"
+            },
+            "ColumnName": "JUCHU_NBR_REF"
+          },
+          {
+            "GUID": "4bc507ba-9d93-40e2-98f0-05a47014b5c8",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "MITSUMORI_NBR",
+              "GUID": "b8a0d497-edd7-4207-8a3f-9a7df27841a9"
+            },
+            "ColumnName": "MITSUMORI_NBR"
+          },
+          {
+            "GUID": "463a51c8-b6a8-475f-ac9d-1c3585b74296",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "MITSUMORI_NBR_KISAI",
+              "GUID": "83447dc1-f8c0-4000-8136-d10f2c8cf369"
+            },
+            "ColumnName": "MITSUMORI_NBR_KISAI"
+          },
+          {
+            "GUID": "c3a1c5c0-b025-4b3d-be14-b6771e6a6e45",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "RIREKI_SEQ_NBR",
+              "GUID": "3094cd4d-aeb4-49f9-a23e-b5d15fab17b6"
+            },
+            "ColumnName": "RIREKI_SEQ_NBR"
+          },
+          {
+            "GUID": "affd4885-0c96-4066-8b61-01ba0c0a0ea9",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "EDABAN",
+              "GUID": "afe6ec0a-57f6-4f89-aa91-fb3f9bf13c91"
+            },
+            "ColumnName": "EDABAN"
+          },
+          {
+            "GUID": "465eec21-f2a7-48a0-ac09-57840b880638",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KIGYO_CODE",
+              "GUID": "17749286-53d0-4702-9866-af7469592716"
+            },
+            "ColumnName": "KIGYO_CODE"
+          },
+          {
+            "GUID": "4782dc69-3f17-48fa-9ba9-b01e7eda2daa",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "TORIHIKISAKI_CODE",
+              "GUID": "98ad2b53-5325-4059-bbf4-21d9a94db59e"
+            },
+            "ColumnName": "TORIHIKISAKI_CODE"
+          },
+          {
+            "GUID": "4e7541c1-465e-47f8-8237-11091d338e74",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "NONYUSAKI",
+              "GUID": "a820ada2-c535-4205-874b-03c559c84ea8"
+            },
+            "ColumnName": "NONYUSAKI"
+          },
+          {
+            "GUID": "2ff80d4b-5512-417c-98d6-0e88ef41d608",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "NONYUSAKI_RYAKU",
+              "GUID": "a69f80c9-9f84-4438-977d-4eeb0f260087"
+            },
+            "ColumnName": "NONYUSAKI_RYAKU"
+          },
+          {
+            "GUID": "8dbb6e8a-7bcd-4a8b-864b-72ce4f7b28fd",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KOZA_CODE",
+              "GUID": "dda4afe7-02e6-4b7a-b841-41bb6a5c6e10"
+            },
+            "ColumnName": "KOZA_CODE"
+          },
+          {
+            "GUID": "148aceb2-a6c3-42a3-89b5-81b4573dc01f",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "ENDUSER_CODE",
+              "GUID": "ebb425f4-80eb-4e56-bd5b-ebc423e547fa"
+            },
+            "ColumnName": "ENDUSER_CODE"
+          },
+          {
+            "GUID": "6f0dc8d6-868d-4727-834b-d8a26e40286a",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "ENDUSER_TORIHIKISAKI_CODE",
+              "GUID": "93a331d2-a7f1-4408-95f8-07eb5de33c7d"
+            },
+            "ColumnName": "ENDUSER_TORIHIKISAKI_CODE"
+          },
+          {
+            "GUID": "f4c1ea73-d24f-41a3-864e-d403cb3cf7a1",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KOKYAKU_TANTOSHA",
+              "GUID": "6a17d462-15eb-4755-a2de-ae76d5385f9b"
+            },
+            "ColumnName": "KOKYAKU_TANTOSHA"
+          },
+          {
+            "GUID": "081c8ede-2ebb-4183-ad92-1eced1f068fe",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "ENDUSER_TANTOSHA",
+              "GUID": "ced299ec-37ff-45ac-a813-4a4984e24368"
+            },
+            "ColumnName": "ENDUSER_TANTOSHA"
+          },
+          {
+            "GUID": "335f6f94-e2e9-4cac-860c-fea10d09eeb3",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "NONYUSAKI_TANTOSHA",
+              "GUID": "73709c9b-19d7-4079-8e4a-3c56dfd1f29d"
+            },
+            "ColumnName": "NONYUSAKI_TANTOSHA"
+          },
+          {
+            "GUID": "73d569ea-e351-4f21-baea-b49129e21e1c",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SEIKYUSAKI_TANTOSHA",
+              "GUID": "216745e9-b660-4825-8e84-28d810468fe2"
+            },
+            "ColumnName": "SEIKYUSAKI_TANTOSHA"
+          },
+          {
+            "GUID": "216ffa22-9267-4f28-af49-a35864ceebca",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SEIBAN",
+              "GUID": "60dd8716-802b-4447-ab26-a113b10e58ff"
+            },
+            "ColumnName": "SEIBAN"
+          },
+          {
+            "GUID": "62fe1222-5a76-42d1-a0a0-734c8a069664",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "TEHAI_KOBAN",
+              "GUID": "9d9825df-6519-4044-9e38-4e3cb0de0e52"
+            },
+            "ColumnName": "TEHAI_KOBAN"
+          },
+          {
+            "GUID": "b56d37ab-93d0-4c4d-bffd-822e5fe7586a",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "PDM_KOJI_NO",
+              "GUID": "f3c47c8f-d615-4769-a23b-8e6a77c2babb"
+            },
+            "ColumnName": "PDM_KOJI_NO"
+          },
+          {
+            "GUID": "2ab831ff-969a-42f1-99ed-fa22f025abf7",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHUKEI_KUBUN",
+              "GUID": "e3b21a59-6b81-4dc2-9a98-dd05100771f7"
+            },
+            "ColumnName": "SHUKEI_KUBUN"
+          },
+          {
+            "GUID": "4e8f6c3e-7137-46ca-a8a9-5e9cbb3420e3",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "JIGYO_CODE",
+              "GUID": "986189f7-13c3-4119-be38-77c7f5ec94ec"
+            },
+            "ColumnName": "JIGYO_CODE"
+          },
+          {
+            "GUID": "2057f3fa-f09e-4f32-a137-716273937531",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KISHU_CODE",
+              "GUID": "66fd754b-1c72-4939-a298-fd7a2860885e"
+            },
+            "ColumnName": "KISHU_CODE"
+          },
+          {
+            "GUID": "38128ff5-31a6-4c6e-89c2-2c7997ef4c9f",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "TEHAI_KOBAN_KUBUN_CODE",
+              "GUID": "234d7396-7a90-42db-a152-80a4c890c683"
+            },
+            "ColumnName": "TEHAI_KOBAN_KUBUN_CODE"
+          },
+          {
+            "GUID": "f129529b-3248-4910-9df1-a1afd786c97f",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "JUCHU_BASHO_CODE",
+              "GUID": "5ffc930e-f53d-43f7-a5c9-602f1ab5a8e1"
+            },
+            "ColumnName": "JUCHU_BASHO_CODE"
+          },
+          {
+            "GUID": "ee10c3fe-b794-4f33-8200-7ba3a8b6db2f",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SASHIKAE_DATE",
+              "GUID": "b04c588d-cff3-4e30-b3d3-1e5f3db5399f"
+            },
+            "ColumnName": "SASHIKAE_DATE"
+          },
+          {
+            "GUID": "75e7d68d-eb52-4c89-9bf7-ab371343bd65",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "IRAI_DATE",
+              "GUID": "51636218-f85f-431a-a366-6b63d578850a"
+            },
+            "ColumnName": "IRAI_DATE"
+          },
+          {
+            "GUID": "8704e337-45b5-489d-b3a0-20695947b1bd",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "HAKKO_DATE",
+              "GUID": "55c1ff19-4d0c-4bf7-a7c4-f459a85cfb38"
+            },
+            "ColumnName": "HAKKO_DATE"
+          },
+          {
+            "GUID": "797fa3d2-8404-4dbb-80db-946e12b21536",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SASHIKAE_HAKKO_DATE",
+              "GUID": "555ab9a7-90b5-456a-977e-266f8c519261"
+            },
+            "ColumnName": "SASHIKAE_HAKKO_DATE"
+          },
+          {
+            "GUID": "5e2c2673-95ee-42d0-9b21-6eaa6ab066d5",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHUKKASAKI_KUBUN",
+              "GUID": "2971470e-0e27-4487-9030-bdab281e2d78"
+            },
+            "ColumnName": "SHUKKASAKI_KUBUN"
+          },
+          {
+            "GUID": "138be954-c31e-4ba5-9d49-6ef536d861d6",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "BOEKI_JOKEN",
+              "GUID": "fb059292-88da-49a6-9a5d-46fa35ff6b51"
+            },
+            "ColumnName": "BOEKI_JOKEN"
+          },
+          {
+            "GUID": "78923692-cee6-4fb3-aa60-f80b614141d4",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KAIGAI_YUSO_HOSHIKI",
+              "GUID": "51fca283-7048-4a24-a62b-e8a5e1ae8e38"
+            },
+            "ColumnName": "KAIGAI_YUSO_HOSHIKI"
+          },
+          {
+            "GUID": "148e0057-ccea-49f9-a3de-e0fd5f50672b",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "TSUKAN_GYOSHA",
+              "GUID": "80b5b85d-5d53-4f9f-b9bf-0acc7f3b6768"
+            },
+            "ColumnName": "TSUKAN_GYOSHA"
+          },
+          {
+            "GUID": "2b35a7f1-61e1-4b28-bde8-7c325b8260ef",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SAISHU_USER",
+              "GUID": "c62f3ad9-136e-4c37-87bd-02d3979900a3"
+            },
+            "ColumnName": "SAISHU_USER"
+          },
+          {
+            "GUID": "59812291-dcd3-4b37-b520-fd9217f717d5",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHINKOKU_KINGAKU",
+              "GUID": "eff88ea9-6d50-4e2e-8d0c-6cbd3bc89bf5"
+            },
+            "ColumnName": "SHINKOKU_KINGAKU"
+          },
+          {
+            "GUID": "9f0e7545-a9c4-4c40-abdb-0eaec0c32704",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "BUNRUI",
+              "GUID": "8f905ac7-b1ee-4a59-9603-c4e31489c008"
+            },
+            "ColumnName": "BUNRUI"
+          },
+          {
+            "GUID": "45b4068e-ae9c-4f20-b495-f58cba3a4103",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHIKIBETSU",
+              "GUID": "4f6b2da7-d73b-4afd-8310-ea9a01ad65ee"
+            },
+            "ColumnName": "SHIKIBETSU"
+          },
+          {
+            "GUID": "b94c92bb-a842-408c-987c-adf0d72e720e",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "TOSO_COLOR",
+              "GUID": "f1bfcfb9-fb28-46dd-95a3-08bcc2978f8b"
+            },
+            "ColumnName": "TOSO_COLOR"
+          },
+          {
+            "GUID": "161bfe96-2050-4c2e-8597-ac93f9bb2597",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KIBO_NOKI",
+              "GUID": "447e2234-5183-4d52-bcdf-7cf310a10009"
+            },
+            "ColumnName": "KIBO_NOKI"
+          },
+          {
+            "GUID": "4a1eeec7-a96c-466f-8fa6-1865819dc3ed",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KIBO_NOKI_BUNRUI",
+              "GUID": "c9c4b81f-f429-4407-920a-62e817f1e2c9"
+            },
+            "ColumnName": "KIBO_NOKI_BUNRUI"
+          },
+          {
+            "GUID": "09b1f6e2-64cb-42c6-9946-a456b0c7fa9b",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHOSHA_CODE",
+              "GUID": "0f9c25ed-9f9b-4999-9d6d-bd2a23b2d0d5"
+            },
+            "ColumnName": "SHOSHA_CODE"
+          },
+          {
+            "GUID": "1bc02edc-ffa0-43e5-b5c4-e3e2c7a29c81",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHOSHA_TANTO",
+              "GUID": "a3625c6c-2277-4259-9fd7-cfc1d30145a5"
+            },
+            "ColumnName": "SHOSHA_TANTO"
+          },
+          {
+            "GUID": "47578135-d1cc-4ae9-affa-71ac039a1282",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "TANPIN_IRAI_BUKKEN_NAME",
+              "GUID": "7447b6d7-e026-4709-98f0-a2e59ee18748"
+            },
+            "ColumnName": "TANPIN_IRAI_BUKKEN_NAME"
+          },
+          {
+            "GUID": "e4a9e803-fe9d-4cb9-bec9-8580d72552a5",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHIYOSHO_NBR",
+              "GUID": "5eb5e6ce-f1be-4c7a-89c9-95ba7a59c3a7"
+            },
+            "ColumnName": "SHIYOSHO_NBR"
+          },
+          {
+            "GUID": "a95989fa-4db5-472b-972a-8a1f1d9f5532",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "CHUMONSHO_NBR",
+              "GUID": "c662d910-bab8-4342-912a-9f8b4ec8addf"
+            },
+            "ColumnName": "CHUMONSHO_NBR"
+          },
+          {
+            "GUID": "95266cbe-5c51-4cd1-984e-54fd48166bf3",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "CHUMONSHO_NBR_KISAI",
+              "GUID": "0be3c497-aca4-4da7-b8d0-3f368c05b9d1"
+            },
+            "ColumnName": "CHUMONSHO_NBR_KISAI"
+          },
+          {
+            "GUID": "b8cec8d9-e024-44de-bb87-353cd87beb49",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KOKYAKU_CHUMONSHO_NBR",
+              "GUID": "83847ce9-f8eb-438c-a856-fef8f69f7f96"
+            },
+            "ColumnName": "KOKYAKU_CHUMONSHO_NBR"
+          },
+          {
+            "GUID": "ed067dad-8e1f-4416-ab86-9e62642769b6",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KOKYAKU_CHUMONSHO_NBR_KISAI",
+              "GUID": "fac76970-f509-4f7b-91d0-520e0689d0b5"
+            },
+            "ColumnName": "KOKYAKU_CHUMONSHO_NBR_KISAI"
+          },
+          {
+            "GUID": "2c3a95b4-7811-42b9-a324-d0b4ab5e3b88",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SOCHI_SERIAL_NBR",
+              "GUID": "ca4cd1b0-8bd1-44a3-a3c8-ba20f6641e77"
+            },
+            "ColumnName": "SOCHI_SERIAL_NBR"
+          },
+          {
+            "GUID": "9f705cfe-a43a-439d-afe1-885002fb21db",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "ORDER_NO",
+              "GUID": "ba835e0a-c602-44c9-9cbf-7c153f95132a"
+            },
+            "ColumnName": "ORDER_NO"
+          },
+          {
+            "GUID": "bb91feb8-6fc9-4b23-86a4-99231a2c4c9d",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "HANBAI_KATASHIKI",
+              "GUID": "624c8a21-5300-4cb5-bb2c-c35079a5c85a"
+            },
+            "ColumnName": "HANBAI_KATASHIKI"
+          },
+          {
+            "GUID": "364cb76f-f4fb-4381-abb7-332e41426ccc",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KISHU",
+              "GUID": "ca7f2fc8-cadc-4495-9bfe-2a0419f3e4ce"
+            },
+            "ColumnName": "KISHU"
+          },
+          {
+            "GUID": "acedc62a-541e-49a8-a9cb-3df489deba05",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KIBAN",
+              "GUID": "5ac68cd1-0069-4253-b8a2-fb2d1fe620ea"
+            },
+            "ColumnName": "KIBAN"
+          },
+          {
+            "GUID": "6013ddb8-7d62-4a46-8a00-ef317ebdaafb",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHIYO_CODE",
+              "GUID": "448b58c5-967f-4415-a161-3055af89c007"
+            },
+            "ColumnName": "SHIYO_CODE"
+          },
+          {
+            "GUID": "bdc3d278-7059-4b01-add2-74900a2524d0",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "ENGINE_RYAKU",
+              "GUID": "d4e28e31-a1ea-4b0b-afe3-178c7e916777"
+            },
+            "ColumnName": "ENGINE_RYAKU"
+          },
+          {
+            "GUID": "36315c92-2f5b-4bd7-8773-14af08b97628",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "JCI_KATASHIKI",
+              "GUID": "8135276f-f0e1-489a-81f2-6077a0336b72"
+            },
+            "ColumnName": "JCI_KATASHIKI"
+          },
+          {
+            "GUID": "1c199b42-47d6-4e9e-a999-8b535afd6665",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "HIN_BANGO",
+              "GUID": "214e4f6f-2d22-405f-9772-bfa5ee450750"
+            },
+            "ColumnName": "HIN_BANGO"
+          },
+          {
+            "GUID": "dcc62890-3a7f-4c4e-903c-bc487e5a18de",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "ENGINE_KATASHIKI",
+              "GUID": "d1957a52-7940-4a73-ac45-ef15c379a983"
+            },
+            "ColumnName": "ENGINE_KATASHIKI"
+          },
+          {
+            "GUID": "b4d97dff-d084-4e44-a407-04ff0fb40360",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "ENGINE_NO",
+              "GUID": "e3360c81-20b4-4719-8888-a76fbd05d642"
+            },
+            "ColumnName": "ENGINE_NO"
+          },
+          {
+            "GUID": "cff50244-85b5-4fc2-8a70-6f3105081db9",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "GENSOKUHI",
+              "GUID": "07c7671b-a54b-4399-abd6-79ca38b71c58"
+            },
+            "ColumnName": "GENSOKUHI"
+          },
+          {
+            "GUID": "f68104d4-b697-4233-b472-cfa5cf60f685",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "ENGINE_BIKO",
+              "GUID": "7b3f8c20-0319-45ed-addf-0eeef8b98ea5"
+            },
+            "ColumnName": "ENGINE_BIKO"
+          },
+          {
+            "GUID": "4ac6b67f-4fe0-4ddf-a710-b7f319fd28f8",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "DRIVE_KATASHIKI",
+              "GUID": "f9c51b35-90c3-4d00-b555-d53132ca5630"
+            },
+            "ColumnName": "DRIVE_KATASHIKI"
+          },
+          {
+            "GUID": "13d92b9c-1853-43aa-9ca6-d978854c0157",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "DRIVE_NO",
+              "GUID": "1ecf2b02-ea2b-48bb-81c8-5433c1c46fd1"
+            },
+            "ColumnName": "DRIVE_NO"
+          },
+          {
+            "GUID": "52204af3-c23d-4ec3-b475-081910d6e6e0",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "DRIVE_BIKO",
+              "GUID": "58c45aae-cc42-49c8-8361-0bbfb49d01c5"
+            },
+            "ColumnName": "DRIVE_BIKO"
+          },
+          {
+            "GUID": "e7609c2d-a521-477b-9e0c-07b192e85dc6",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "HONTAI_KAKAKU",
+              "GUID": "eef62a56-63ae-4dd0-8ef3-2915e7e147aa"
+            },
+            "ColumnName": "HONTAI_KAKAKU"
+          },
+          {
+            "GUID": "a94eea03-e8ec-4376-92fc-12fae7faaddd",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SEISAN_KOJO",
+              "GUID": "b6348c89-8c4a-480a-92b3-639f15d37fbd"
+            },
+            "ColumnName": "SEISAN_KOJO"
+          },
+          {
+            "GUID": "750295dd-8c82-487a-85a1-e19c1b162109",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KANSEIGO_SHOCHI",
+              "GUID": "a4168f9c-f5f4-4c2c-be15-32b4f3e11167"
+            },
+            "ColumnName": "KANSEIGO_SHOCHI"
+          },
+          {
+            "GUID": "5909b7b2-15f4-4a62-b774-7c8d8ced5346",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KENSHU_YOTEI_DATE",
+              "GUID": "2d2710a6-fa02-4302-ac32-a541d80742dc"
+            },
+            "ColumnName": "KENSHU_YOTEI_DATE"
+          },
+          {
+            "GUID": "9c453d49-0858-44ea-a1db-62725f543caa",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SEIZO_IRAI_BIKO",
+              "GUID": "31e8cabe-ac66-41f3-a5e1-3ea982b3e993"
+            },
+            "ColumnName": "SEIZO_IRAI_BIKO"
+          },
+          {
+            "GUID": "e7d3e2a5-698a-4635-8f6c-4f09ec41b8dd",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "YMIA_FUTAI_GOUKEI",
+              "GUID": "27f14957-4292-45e0-ae0a-c13d364f4074"
+            },
+            "ColumnName": "YMIA_FUTAI_GOUKEI"
+          },
+          {
+            "GUID": "66b1c8e2-e524-4299-a8a3-a0ca9e56a0f8",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "YMIA_SHIKIRI",
+              "GUID": "177b1066-8e57-4cd3-ad4f-dc863c0a7893"
+            },
+            "ColumnName": "YMIA_SHIKIRI"
+          },
+          {
+            "GUID": "da5d7778-c37e-4e2e-9ee4-a85438e4f780",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "MARGIN_FLAG",
+              "GUID": "30c50774-fb71-4851-b863-8b6d2e78665f"
+            },
+            "ColumnName": "MARGIN_FLAG"
+          },
+          {
+            "GUID": "8903a08f-3928-4933-8a4f-87011c7b1f6c",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "MARGIN_RITSU1",
+              "GUID": "3f6cea90-ac04-47f2-bb34-3651c003fc2c"
+            },
+            "ColumnName": "MARGIN_RITSU1"
+          },
+          {
+            "GUID": "b6b59e0b-e584-4cb6-8eeb-6ddb8af0702c",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "MARGIN_KOMI_KINGAKU1",
+              "GUID": "5a9ae233-00ea-477c-812c-fd4a26179e05"
+            },
+            "ColumnName": "MARGIN_KOMI_KINGAKU1"
+          },
+          {
+            "GUID": "bdb76142-bd41-4b9c-83fe-4056dd55b673",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "MARGIN_RITSU2",
+              "GUID": "617c3fe5-51a8-4402-ba3d-313cbf7a5c2a"
+            },
+            "ColumnName": "MARGIN_RITSU2"
+          },
+          {
+            "GUID": "2b711b62-5b4a-4978-ba4b-e8f696780d9e",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "MARGIN_KOMI_KINGAKU2",
+              "GUID": "cf9dce05-1da5-4385-aecc-6b2446559e9e"
+            },
+            "ColumnName": "MARGIN_KOMI_KINGAKU2"
+          },
+          {
+            "GUID": "d421cdb9-3d9d-4204-983d-7963e6e36829",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "MARGIN_RITSU3",
+              "GUID": "7556413d-38c5-4e01-a8c8-d29871d85172"
+            },
+            "ColumnName": "MARGIN_RITSU3"
+          },
+          {
+            "GUID": "2c526bb5-fe2b-4508-9537-566a873dd6d3",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "MARGIN_KOMI_KINGAKU3",
+              "GUID": "c6e4f3b5-602e-4f73-b1cd-79eb5f0f2e08"
+            },
+            "ColumnName": "MARGIN_KOMI_KINGAKU3"
+          },
+          {
+            "GUID": "5f747578-a20c-4877-883b-24a5d41a34cf",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHIJI_YOTEI_DATE",
+              "GUID": "25e84ac2-8fa6-4ae2-b63d-8fc78d4e3686"
+            },
+            "ColumnName": "SHIJI_YOTEI_DATE"
+          },
+          {
+            "GUID": "4be97a64-fe8a-49b8-af02-ec913137065d",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SEKKEI_SHUTSUZU_YOTEI_DATE",
+              "GUID": "36748232-43e9-4e94-a08c-68b72887b261"
+            },
+            "ColumnName": "SEKKEI_SHUTSUZU_YOTEI_DATE"
+          },
+          {
+            "GUID": "908b08bc-89f9-4eb8-8f3b-d3dcd79fca1b",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "BUKAN_YOTEI_DATE",
+              "GUID": "059aa3f6-6121-49aa-abad-b2558e6b864d"
+            },
+            "ColumnName": "BUKAN_YOTEI_DATE"
+          },
+          {
+            "GUID": "7ec72e64-8687-4e36-9654-ab1a97b8b989",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KUMITATE_KANRYO_YOTEI_DATE",
+              "GUID": "5349dbad-4180-4d46-90a2-e1845a861b09"
+            },
+            "ColumnName": "KUMITATE_KANRYO_YOTEI_DATE"
+          },
+          {
+            "GUID": "50084cb2-f0b6-4ba0-a05f-c5a5ca566be4",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "TACHIAI_YOTEI_DATE",
+              "GUID": "f4d6d6b2-42fe-4d41-b419-078313844b26"
+            },
+            "ColumnName": "TACHIAI_YOTEI_DATE"
+          },
+          {
+            "GUID": "dbfe5074-26c2-4b06-9972-1e152fe70c33",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KOJO_SHUKKA_YOTEI_DATE",
+              "GUID": "0d9e0cb8-bde1-4afd-a0cc-e76179e14bfd"
+            },
+            "ColumnName": "KOJO_SHUKKA_YOTEI_DATE"
+          },
+          {
+            "GUID": "cd64e5b7-f649-49fc-80b3-51afdf1beba9",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "GENCHI_KOJI_KIKAN_KAISHI_YOTEI_DATE",
+              "GUID": "d4935bc9-7791-45b7-a3a8-b71bf40ff77c"
+            },
+            "ColumnName": "GENCHI_KOJI_KIKAN_KAISHI_YOTEI_DATE"
+          },
+          {
+            "GUID": "792ec9ec-bfd3-49fe-b056-ea4a61d5742e",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "GENCHI_KOJI_KIKAN_SHURYO_YOTEI_DATE",
+              "GUID": "f41f8e39-4889-4e5a-af5d-72585156e298"
+            },
+            "ColumnName": "GENCHI_KOJI_KIKAN_SHURYO_YOTEI_DATE"
+          },
+          {
+            "GUID": "11b4d342-bd60-494b-a7fc-0c2eb0f950b4",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHIJI_DATE",
+              "GUID": "e97e304f-907e-4faf-aaa5-94e863deb8aa"
+            },
+            "ColumnName": "SHIJI_DATE"
+          },
+          {
+            "GUID": "b2fe6fac-6ded-46c7-a9f5-c3a8cb480b01",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SEKKEI_SHUTSUZU_DATE",
+              "GUID": "0518c6ba-16d2-464f-8093-4f7dbb9e95a1"
+            },
+            "ColumnName": "SEKKEI_SHUTSUZU_DATE"
+          },
+          {
+            "GUID": "f476718f-eac9-492c-a582-5df12aa20822",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "BUKAN_DATE",
+              "GUID": "d4d472a8-208c-4906-8a10-8bd778305d58"
+            },
+            "ColumnName": "BUKAN_DATE"
+          },
+          {
+            "GUID": "bd7b5e0a-189b-4c49-8472-1fb663520448",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KUMITATE_KANRYO_DATE",
+              "GUID": "9cf65ef0-2b0a-4e41-b605-2d0dd820985b"
+            },
+            "ColumnName": "KUMITATE_KANRYO_DATE"
+          },
+          {
+            "GUID": "cfaf98b7-c5f2-4439-940c-ae2bc6493666",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "TACHIAI_DATE",
+              "GUID": "c83ce593-9456-4fbf-8738-0175015db98b"
+            },
+            "ColumnName": "TACHIAI_DATE"
+          },
+          {
+            "GUID": "84c055a4-fc45-42cd-a3f8-3f143cb01d58",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KOJO_SHUKKA_DATE",
+              "GUID": "21ae9a64-b7c3-4852-943a-96be8b558bf1"
+            },
+            "ColumnName": "KOJO_SHUKKA_DATE"
+          },
+          {
+            "GUID": "5f9c676b-e782-4a9a-ba23-2835f9db3d9a",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "GENCHI_KOJI_KIKAN_KAISHI_DATE",
+              "GUID": "f77f937d-24ca-4829-8594-f89125e3b90b"
+            },
+            "ColumnName": "GENCHI_KOJI_KIKAN_KAISHI_DATE"
+          },
+          {
+            "GUID": "b6f80755-741d-4964-834f-902171ccda11",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "GENCHI_KOJI_KIKAN_SHURYO_DATE",
+              "GUID": "7d4f403e-6a17-45b1-a16c-5aefcdebf628"
+            },
+            "ColumnName": "GENCHI_KOJI_KIKAN_SHURYO_DATE"
+          },
+          {
+            "GUID": "01a5d617-086e-4122-9609-adb484d80844",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KENSHU_DATE",
+              "GUID": "9e75cd98-7843-4d65-a405-b1af723d9dcd"
+            },
+            "ColumnName": "KENSHU_DATE"
+          },
+          {
+            "GUID": "88780327-fce3-4751-a672-db2fc8dceae3",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SEIHAN_CHOSEI_KEKKA",
+              "GUID": "3202b451-efcf-4a98-8b20-b187929560ec"
+            },
+            "ColumnName": "SEIHAN_CHOSEI_KEKKA"
+          },
+          {
+            "GUID": "11b770a5-7f04-4fa4-9e72-cdc5cc3ef0f6",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SEIZO_SASHIZU_BIKO",
+              "GUID": "6ccfd601-9d6b-4336-8ee2-4cc8e9d75cc8"
+            },
+            "ColumnName": "SEIZO_SASHIZU_BIKO"
+          },
+          {
+            "GUID": "42a25ccd-0443-44cc-9b5c-b89a4277555e",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "URIAGE_LIST_BIKO",
+              "GUID": "9fd1f511-36fe-4106-8e5c-c95aa43e76b4"
+            },
+            "ColumnName": "URIAGE_LIST_BIKO"
+          },
+          {
+            "GUID": "2705fc5c-fe17-41be-8b43-3558833f0afc",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "TENPU_FILE1",
+              "GUID": "70819be9-a56e-4196-a718-5641a69e8b99"
+            },
+            "ColumnName": "TENPU_FILE1"
+          },
+          {
+            "GUID": "09705145-332b-4a32-8af6-948b508e89d3",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "TENPU_FILE2",
+              "GUID": "99e59f51-051d-4bd8-95c5-d71a98c4e9db"
+            },
+            "ColumnName": "TENPU_FILE2"
+          },
+          {
+            "GUID": "f2dbe9dd-e69c-4da3-8d1b-4ee9aa9f7b19",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "TENPU_FILE3",
+              "GUID": "d3be154d-9404-4b0f-99ff-0aa5ee1d6116"
+            },
+            "ColumnName": "TENPU_FILE3"
+          },
+          {
+            "GUID": "eff25988-146f-49d5-806f-df9ffd63c3e7",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "EIGYO_TANTOSHA_CODE",
+              "GUID": "53b14106-7177-4837-b1aa-a7d98d9ce2fc"
+            },
+            "ColumnName": "EIGYO_TANTOSHA_CODE"
+          },
+          {
+            "GUID": "6671a181-b796-4873-9af3-d9d893f9bf42",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHINSEI_NBR",
+              "GUID": "ebb19c90-c4ab-4d42-815c-f8e5b8f13637"
+            },
+            "ColumnName": "SHINSEI_NBR"
+          },
+          {
+            "GUID": "f97f4bb8-bfda-4a87-898e-ac220e408a40",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KAIRAN_FLAG",
+              "GUID": "95f72d6e-7090-4af6-a52b-acbd321db3c3"
+            },
+            "ColumnName": "KAIRAN_FLAG"
+          },
+          {
+            "GUID": "899c33c9-c406-466a-907d-b1debabe7216",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHINSEI_DATE",
+              "GUID": "5743d078-c59d-4e8a-a162-7fa6f8104f5f"
+            },
+            "ColumnName": "SHINSEI_DATE"
+          },
+          {
+            "GUID": "c5f3fa60-a07b-4a96-9c24-0131300cdff9",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "DELETE_FLG",
+              "GUID": "6ceddff9-037f-47ba-a759-9b954070080c"
+            },
+            "ColumnName": "DELETE_FLG"
+          },
+          {
+            "GUID": "a1b2f8b9-9406-41d4-a7e0-f0b6cdead938",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "SHUKKA_HANTEI_FLG",
+              "GUID": "a7a15e46-e044-43fb-be97-788aacc4721d"
+            },
+            "ColumnName": "SHUKKA_HANTEI_FLG"
+          },
+          {
+            "GUID": "e8985fd7-eb4c-426e-adf4-a964d9b6106b",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "MRP_TAISHO_FLG",
+              "GUID": "d02eb738-ecff-4ae7-9cab-50a1f85a3428"
+            },
+            "ColumnName": "MRP_TAISHO_FLG"
+          },
+          {
+            "GUID": "a0c963f8-ab9c-46ac-a5b6-ce5d4998d9c0",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "COMMENT",
+              "GUID": "06a7e08e-8761-4583-a89d-d7c3fc647ff7"
+            },
+            "ColumnName": "COMMENT"
+          },
+          {
+            "GUID": "da3da4f1-85f2-4f4b-b076-208bfd6e8844",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "TOROKU_TIMESTAMP",
+              "GUID": "2ddc7efd-e0c6-4ddc-b2c5-da23d6c92bf0"
+            },
+            "ColumnName": "TOROKU_TIMESTAMP"
+          },
+          {
+            "GUID": "daeb91a4-eca3-4bba-9ec8-9f6c54e1a46e",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "TOROKUSHA_CODE",
+              "GUID": "438b2241-4ae0-4596-a0b3-133e186abaf0"
+            },
+            "ColumnName": "TOROKUSHA_CODE"
+          },
+          {
+            "GUID": "75d46252-0efa-42af-8604-dc4cffa9ea0d",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KOSHIN_TIMESTAMP",
+              "GUID": "7d474a8e-5573-4015-96fe-2c96c530d0b3"
+            },
+            "ColumnName": "KOSHIN_TIMESTAMP"
+          },
+          {
+            "GUID": "523b959d-1129-48c4-83b8-102f28cfe871",
+            "BindingInfo": {
+              "TableName": "tjuchu",
+              "ColumnName": "KOSHINSHA_CODE",
+              "GUID": "a0bf764f-422d-4d9a-8771-f64c376fc9a7"
+            },
+            "ColumnName": "KOSHINSHA_CODE"
+          }
+        ],
+        "SqlCondition": {
+          "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+          "ColumnBindingInfo": {
+            "TableName": "tjuchu",
+            "ColumnName": "TEHAI_KOBAN",
+            "GUID": "918c10d6-250c-4656-ad24-78dfebfd5f7a"
+          },
+          "Value": {
+            "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+            "SerializeProperty": "=工事番号"
+          }
+        }
+      },
+      "ReportDataSourceParams": [
+        {
+          "Name": "工事番号"
+        }
+      ],
+      "ColumnsType": [
+        "string",
+        "integer",
+        "integer",
+        "integer",
+        "integer",
+        "boolean",
+        "integer",
+        "integer",
+        "integer",
+        "string",
+        "string",
+        "string",
+        "string",
+        "integer",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "integer",
+        "integer",
+        "integer",
+        "integer",
+        "integer",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "string",
+        "integer",
+        "integer",
+        "integer",
+        "string",
+        "integer",
+        "integer",
+        "integer",
+        "string",
+        "date-time",
+        "integer",
+        "integer",
+        "string",
+        "string",
+        "string",
+        "string",
+        "boolean",
+        "string",
+        "boolean",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "integer",
+        "integer",
+        "integer",
+        "date-time",
+        "string",
+        "integer",
+        "integer",
+        "integer",
+        "integer",
+        "number",
+        "integer",
+        "number",
+        "integer",
+        "number",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "date-time",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "integer",
+        "boolean",
+        "date-time",
+        "boolean",
+        "boolean",
+        "boolean",
+        "string",
+        "date-time",
+        "string",
+        "date-time",
+        "string"
+      ]
+    }
+  ],
+  "PermissionData": {
+    "$type": "Forguncy.RbacPermission.Core.Impl.ActiveReport.ActiveReportPermissionData, Forguncy.RbacPermission.Core",
+    "permissionResource": {
+      "$type": "Forguncy.RbacPermission.Core.Impl.ActiveReport.ActiveReportPermissionResource, Forguncy.RbacPermission.Core"
+    },
+    "permissionBindings": [
+      {
+        "$type": "Forguncy.RbacPermission.Core.Impl.ActiveReport.ActiveReportPermissionBinding, Forguncy.RbacPermission.Core",
+        "activeReportPermissionType": 1,
+        "roleNames": [
+          "FGC_LoginUser"
+        ]
+      },
+      {
+        "$type": "Forguncy.RbacPermission.Core.Impl.ActiveReport.ActiveReportPermissionBinding, Forguncy.RbacPermission.Core",
+        "activeReportPermissionType": 2,
+        "roleNames": [
+          "FGC_LoginUser"
+        ]
+      }
+    ]
+  }
+}

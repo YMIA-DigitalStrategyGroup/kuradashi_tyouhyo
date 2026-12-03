@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2005/01/reportdefinition">
-	<dd:Name xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">Report1111111111111111111111111111111111111111111</dd:Name>
+	<dd:Name xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">Report111111111111111111111111111111111111111111111</dd:Name>
 	<Body>
 		<Height>29.7cm</Height>
 		<ReportItems>
@@ -61,7 +61,7 @@
 								<Top>0.053cm</Top>
 								<Left>3in</Left>
 								<Width>1.25in</Width>
-								<Height>0.697cm</Height>
+								<Height>1.067cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -688,7 +688,7 @@
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
-								<Value>=Fields!SHIYO_CODE.Value</Value>
+								<Value>=First(Fields!SHIYO_CODE.Value, "受注テーブル_在庫品__DataSet")</Value>
 							</Textbox>
 							<Textbox Name="TextBox23">
 								<Top>1.1141in</Top>
