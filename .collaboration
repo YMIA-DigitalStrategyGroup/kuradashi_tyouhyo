@@ -318,5 +318,15 @@
     },
     "LockDateTime": "2026-12-03T09:54:03.581881+09:00",
     "ModuleType": 17
+  },
+  {
+    "ModuleName": "PageReport/倉出しメニュー（ひもつき品）※12月3日時点のバックアップ",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\ME023221",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-03T09:54:39.9179584+09:00",
+    "ModuleType": 17
   }
 ]
