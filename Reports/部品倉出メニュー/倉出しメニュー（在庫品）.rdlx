@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2005/01/reportdefinition">
-	<dd:Name xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">Report1111111111111111111111111111111111111111111111</dd:Name>
+	<dd:Name xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">Report111111111111111111111111111111111111111111111111</dd:Name>
 	<Body>
 		<Height>29.7cm</Height>
 		<ReportItems>
@@ -99,6 +99,8 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Center</TextAlign>
+									<VerticalAlign>Middle</VerticalAlign>
 									<BorderStyle>
 										<Default>Groove</Default>
 									</BorderStyle>
@@ -126,6 +128,8 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Center</TextAlign>
+									<VerticalAlign>Middle</VerticalAlign>
 									<BorderStyle>
 										<Default>Groove</Default>
 									</BorderStyle>
@@ -241,7 +245,7 @@
 																</BorderStyle>
 															</Style>
 															<CanGrow>true</CanGrow>
-															<Value>名称／企画・寸法</Value>
+															<Value>名称／規格・寸法</Value>
 														</Textbox>
 													</ReportItems>
 												</TableCell>
@@ -540,10 +544,10 @@
 										<Width>3.798cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>5.092cm</Width>
+										<Width>3.848cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>6.12cm</Width>
+										<Width>7.364cm</Width>
 									</TableColumn>
 									<TableColumn>
 										<Width>2.405cm</Width>
