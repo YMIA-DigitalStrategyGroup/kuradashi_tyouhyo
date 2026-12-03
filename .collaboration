@@ -167,7 +167,17 @@
   },
   {
     "ModuleName": "PCPage/在庫品ページ",
-    "ModuleType": 1
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-03T15:37:53.6579647+09:00",
+    "ModuleType": 1,
+    "ToRemoveFiles": [
+      "Pages\\部品倉出メニュー\\在庫品ページ.json",
+      "Pages\\部品倉出メニュー\\在庫品ページ.rd"
+    ]
   },
   {
     "ModuleName": "MasterPCPage/FGC_ユーザーマスターページ",
