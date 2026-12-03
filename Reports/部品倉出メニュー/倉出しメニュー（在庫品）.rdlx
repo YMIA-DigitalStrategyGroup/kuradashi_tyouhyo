@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2005/01/reportdefinition">
-	<dd:Name xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">Report111111111111111111111111111111111111111111111</dd:Name>
+	<dd:Name xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">Report1111111111111111111111111111111111111111111111</dd:Name>
 	<Body>
 		<Height>29.7cm</Height>
 		<ReportItems>
@@ -179,16 +179,11 @@
 																<TextAlign>Center</TextAlign>
 																<VerticalAlign>Middle</VerticalAlign>
 																<BorderColor>
-																	<Bottom>=Theme.Colors!Accent1</Bottom>
-																	<Top>=Theme.Colors!Accent1</Top>
+																	<Default>=Theme.Colors!Dark1</Default>
 																</BorderColor>
 																<BorderStyle>
 																	<Default>Groove</Default>
 																</BorderStyle>
-																<BorderWidth>
-																	<Bottom>2pt</Bottom>
-																	<Top>1pt</Top>
-																</BorderWidth>
 															</Style>
 															<CanGrow>true</CanGrow>
 															<Value>ロケーション</Value>
@@ -212,16 +207,11 @@
 																<TextAlign>Center</TextAlign>
 																<VerticalAlign>Middle</VerticalAlign>
 																<BorderColor>
-																	<Bottom>=Theme.Colors!Accent1</Bottom>
-																	<Top>=Theme.Colors!Accent1</Top>
+																	<Default>=Theme.Colors!Dark1</Default>
 																</BorderColor>
 																<BorderStyle>
 																	<Default>Groove</Default>
 																</BorderStyle>
-																<BorderWidth>
-																	<Bottom>2pt</Bottom>
-																	<Top>1pt</Top>
-																</BorderWidth>
 															</Style>
 															<Value>部品コード</Value>
 														</Textbox>
@@ -244,16 +234,11 @@
 																<TextAlign>Center</TextAlign>
 																<VerticalAlign>Middle</VerticalAlign>
 																<BorderColor>
-																	<Bottom>=Theme.Colors!Accent1</Bottom>
-																	<Top>=Theme.Colors!Accent1</Top>
+																	<Default>=Theme.Colors!Dark1</Default>
 																</BorderColor>
 																<BorderStyle>
 																	<Default>Groove</Default>
 																</BorderStyle>
-																<BorderWidth>
-																	<Bottom>2pt</Bottom>
-																	<Top>1pt</Top>
-																</BorderWidth>
 															</Style>
 															<CanGrow>true</CanGrow>
 															<Value>名称／企画・寸法</Value>
@@ -277,16 +262,11 @@
 																<TextAlign>Center</TextAlign>
 																<VerticalAlign>Middle</VerticalAlign>
 																<BorderColor>
-																	<Bottom>=Theme.Colors!Accent1</Bottom>
-																	<Top>=Theme.Colors!Accent1</Top>
+																	<Default>=Theme.Colors!Dark1</Default>
 																</BorderColor>
 																<BorderStyle>
 																	<Default>Groove</Default>
 																</BorderStyle>
-																<BorderWidth>
-																	<Bottom>2pt</Bottom>
-																	<Top>1pt</Top>
-																</BorderWidth>
 															</Style>
 															<CanGrow>true</CanGrow>
 															<DataElementName>ロケーション_棚番_</DataElementName>
@@ -311,16 +291,11 @@
 																<TextAlign>Center</TextAlign>
 																<VerticalAlign>Middle</VerticalAlign>
 																<BorderColor>
-																	<Bottom>=Theme.Colors!Accent1</Bottom>
-																	<Top>=Theme.Colors!Accent1</Top>
+																	<Default>=Theme.Colors!Dark1</Default>
 																</BorderColor>
 																<BorderStyle>
 																	<Default>Groove</Default>
 																</BorderStyle>
-																<BorderWidth>
-																	<Bottom>2pt</Bottom>
-																	<Top>1pt</Top>
-																</BorderWidth>
 															</Style>
 															<Value>サイン</Value>
 														</Textbox>
@@ -348,7 +323,7 @@
 																<BackgroundColor>=Theme.Colors(1,1)</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
 																<FontFamily>=Theme.Fonts!MinorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MinorFont.Size</FontSize>
+																<FontSize>11pt</FontSize>
 																<FontStyle>=Theme.Fonts!MinorFont.Style</FontStyle>
 																<FontWeight>=Theme.Fonts!MinorFont.Weight</FontWeight>
 																<PaddingBottom>2pt</PaddingBottom>
@@ -377,7 +352,7 @@
 																<BackgroundColor>=Theme.Colors(1,1)</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
 																<FontFamily>=Theme.Fonts!MinorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MinorFont.Size</FontSize>
+																<FontSize>12pt</FontSize>
 																<FontStyle>=Theme.Fonts!MinorFont.Style</FontStyle>
 																<FontWeight>=Theme.Fonts!MinorFont.Weight</FontWeight>
 																<PaddingBottom>2pt</PaddingBottom>
@@ -403,7 +378,7 @@
 																<BackgroundColor>=Theme.Colors(1,1)</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
 																<FontFamily>=Theme.Fonts!MinorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MinorFont.Size</FontSize>
+																<FontSize>11pt</FontSize>
 																<FontStyle>=Theme.Fonts!MinorFont.Style</FontStyle>
 																<FontWeight>=Theme.Fonts!MinorFont.Weight</FontWeight>
 																<PaddingBottom>2pt</PaddingBottom>
@@ -430,9 +405,9 @@
 																<BackgroundColor>=Theme.Colors(1,1)</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
 																<FontFamily>=Theme.Fonts!MinorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MinorFont.Size</FontSize>
+																<FontSize>11pt</FontSize>
 																<FontStyle>=Theme.Fonts!MinorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MinorFont.Weight</FontWeight>
+																<FontWeight>700</FontWeight>
 																<PaddingBottom>2pt</PaddingBottom>
 																<PaddingLeft>2pt</PaddingLeft>
 																<PaddingRight>2pt</PaddingRight>
@@ -484,7 +459,7 @@
 																<BackgroundColor>=Theme.Colors(1,1)</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
 																<FontFamily>=Theme.Fonts!MinorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MinorFont.Size</FontSize>
+																<FontSize>11pt</FontSize>
 																<FontStyle>=Theme.Fonts!MinorFont.Style</FontStyle>
 																<FontWeight>=Theme.Fonts!MinorFont.Weight</FontWeight>
 																<PaddingBottom>2pt</PaddingBottom>
@@ -511,7 +486,7 @@
 																<BackgroundColor>=Theme.Colors(1,1)</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
 																<FontFamily>=Theme.Fonts!MinorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MinorFont.Size</FontSize>
+																<FontSize>11pt</FontSize>
 																<FontStyle>=Theme.Fonts!MinorFont.Style</FontStyle>
 																<FontWeight>=Theme.Fonts!MinorFont.Weight</FontWeight>
 																<PaddingBottom>2pt</PaddingBottom>
@@ -536,7 +511,7 @@
 																<BackgroundColor>=Theme.Colors(1,1)</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
 																<FontFamily>=Theme.Fonts!MinorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MinorFont.Size</FontSize>
+																<FontSize>11pt</FontSize>
 																<FontStyle>=Theme.Fonts!MinorFont.Style</FontStyle>
 																<FontWeight>=Theme.Fonts!MinorFont.Weight</FontWeight>
 																<PaddingBottom>2pt</PaddingBottom>
@@ -579,15 +554,14 @@
 								</TableColumns>
 							</Table>
 							<Textbox Name="TextBox15">
-								<Top>1.3543in</Top>
-								<Left>0.2657in</Left>
-								<Width>3.0157in</Width>
-								<Height>0.6457in</Height>
+								<Top>1.5in</Top>
+								<Width>3.2814in</Width>
+								<Height>0.5in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
 									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontSize>14pt</FontSize>
 									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
 									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
 									<PaddingBottom>2pt</PaddingBottom>
@@ -608,15 +582,15 @@
 								<Value>=Fields.Item("製番").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox16">
-								<Top>1.1141in</Top>
-								<Left>0.2657in</Left>
-								<Width>3.0157in</Width>
+								<Top>1.2503in</Top>
+								<Left>0cm</Left>
+								<Width>3.2814in</Width>
 								<Height>0.2402in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
 									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontSize>11pt</FontSize>
 									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
 									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
 									<PaddingBottom>2pt</PaddingBottom>
@@ -635,15 +609,15 @@
 								<Value>工事NO,</Value>
 							</Textbox>
 							<Textbox Name="TextBox17">
-								<Top>1.1141in</Top>
-								<Left>3.2814in</Left>
-								<Width>2.9843in</Width>
+								<Top>1.25in</Top>
+								<Left>3.2811in</Left>
+								<Width>2.2189in</Width>
 								<Height>0.2402in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
 									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontSize>11pt</FontSize>
 									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
 									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
 									<PaddingBottom>2pt</PaddingBottom>
@@ -662,15 +636,15 @@
 								<Value>仕様コード</Value>
 							</Textbox>
 							<Textbox Name="TextBox18">
-								<Top>1.3543in</Top>
+								<Top>1.5in</Top>
 								<Left>3.2814in</Left>
-								<Width>2.9843in</Width>
-								<Height>0.6457in</Height>
+								<Width>2.2186in</Width>
+								<Height>0.5in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
 									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontSize>14pt</FontSize>
 									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
 									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
 									<PaddingBottom>2pt</PaddingBottom>
@@ -691,15 +665,15 @@
 								<Value>=First(Fields!SHIYO_CODE.Value, "受注テーブル_在庫品__DataSet")</Value>
 							</Textbox>
 							<Textbox Name="TextBox23">
-								<Top>1.1141in</Top>
-								<Left>6.2657in</Left>
-								<Width>0.9843in</Width>
+								<Top>1.2503in</Top>
+								<Left>5.5in</Left>
+								<Width>1.9803in</Width>
 								<Height>0.2402in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
 									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontSize>11pt</FontSize>
 									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
 									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
 									<PaddingBottom>2pt</PaddingBottom>
@@ -718,15 +692,15 @@
 								<Value>倉出工程</Value>
 							</Textbox>
 							<Textbox Name="TextBox24">
-								<Top>1.3543in</Top>
-								<Left>6.2657in</Left>
-								<Width>0.9843in</Width>
-								<Height>0.6457in</Height>
+								<Top>1.5in</Top>
+								<Left>5.5in</Left>
+								<Width>1.9803in</Width>
+								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
 									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontSize>11pt</FontSize>
 									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
 									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
 									<PaddingBottom>2pt</PaddingBottom>
@@ -745,6 +719,35 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<Value>=Fields.Item("倉出工程").Value</Value>
+							</Textbox>
+							<Textbox Name="TextBox14">
+								<Top>1.75in</Top>
+								<Left>5.5in</Left>
+								<Width>1.9804in</Width>
+								<Height>0.25in</Height>
+								<Style>
+									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+									<Color>=Theme.Colors!Dark1</Color>
+									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
+									<FontSize>11pt</FontSize>
+									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
+									<PaddingBottom>2pt</PaddingBottom>
+									<PaddingLeft>2pt</PaddingLeft>
+									<PaddingRight>2pt</PaddingRight>
+									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Center</TextAlign>
+									<VerticalAlign>Middle</VerticalAlign>
+									<BorderStyle>
+										<Default>Groove</Default>
+									</BorderStyle>
+								</Style>
+								<ZIndex>20</ZIndex>
+								<Custom><ReportStyle>
+	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
+	<StyleName>Dark 1 Major</StyleName>
+</ReportStyle></Custom>
+								<Value>=Fields!工程名.Value</Value>
 							</Textbox>
 						</ReportItems>
 						<Style>
@@ -778,7 +781,7 @@
 	<DataSources>
 		<DataSource Name="在庫品明細">
 			<ConnectionProperties>
-				<ConnectString>jsondoc=http://localhost:24527/Forguncy/ARDataSource/GetDataSource/e977bf36-78e5-4077-a641-c93d7b04299a;schemadata={"type":"array","items":{"type":"object","properties":{"製番":{"type":"string"},"倉出品番":{"type":"string"},"品名":{"type":"string"},"規格_寸法":{"type":"string"},"在庫管理区分":{"type":"integer"},"倉出工程":{"type":"string"},"倉出工程名":{"type":"string"},"伝票番号":{"type":"string"},"倉出予定日":{"type":"string"},"倉出4日前":{"type":"string"},"予定数量":{"type":"number"},"単位":{"type":"string"},"ロケーション_棚番_":{"type":"string"},"購買区分":{"type":"string"},"区分名称":{"type":"string"}}}}</ConnectString>
+				<ConnectString>jsondoc=http://localhost:24527/Forguncy/ARDataSource/GetDataSource/e977bf36-78e5-4077-a641-c93d7b04299a;schemadata={"type":"array","items":{"type":"object","properties":{"製番":{"type":"string"},"倉出品番":{"type":"string"},"品名":{"type":"string"},"規格_寸法":{"type":"string"},"在庫管理区分":{"type":"integer"},"倉出工程":{"type":"string"},"伝票番号":{"type":"string"},"倉出予定日":{"type":"string"},"倉出4日前":{"type":"string"},"予定数量":{"type":"number"},"単位":{"type":"string"},"ロケーション_棚番_":{"type":"string"},"購買区分":{"type":"string"},"区分名称":{"type":"string"},"工程名":{"type":"string"}}}}</ConnectString>
 				<DataProvider>JSON</DataProvider>
 			</ConnectionProperties>
 		</DataSource>
@@ -810,9 +813,6 @@
 				<Field Name="倉出工程">
 					<DataField>倉出工程</DataField>
 				</Field>
-				<Field Name="倉出工程名">
-					<DataField>倉出工程名</DataField>
-				</Field>
 				<Field Name="伝票番号">
 					<DataField>伝票番号</DataField>
 				</Field>
@@ -836,6 +836,9 @@
 				</Field>
 				<Field Name="区分名称">
 					<DataField>区分名称</DataField>
+				</Field>
+				<Field Name="工程名">
+					<DataField>工程名</DataField>
 				</Field>
 			</Fields>
 			<Query>

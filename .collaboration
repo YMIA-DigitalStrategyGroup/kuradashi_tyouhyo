@@ -13,16 +13,7 @@
   },
   {
     "ModuleName": "TableView/ymia_v_kuradashi_buhin",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-03T15:11:56.2578795+09:00",
-    "ModuleType": 23,
-    "ToRemoveFiles": [
-      "Tables\\部品倉出メニュー\\ymia_v_kuradashi_buhin.json"
-    ]
+    "ModuleType": 23
   },
   {
     "ModuleName": "TableView/ymia_v_kuradashi_kotei_select",
@@ -145,20 +136,6 @@
     "ModuleType": 2
   },
   {
-    "ModuleName": "PCPage/ページ1",
-    "State": 2,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-03T15:13:51.7674225+09:00",
-    "ModuleType": 1,
-    "ToRemoveFiles": [
-      "Pages\\ページ1.json",
-      "Pages\\ページ1.rd"
-    ]
-  },
-  {
     "ModuleName": "Pages/部品倉出メニュー",
     "ModuleType": 6
   },
@@ -204,17 +181,7 @@
   },
   {
     "ModuleName": "PageReport/倉出しメニュー（ひもつき品）",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-03T15:13:05.1263567+09:00",
-    "ModuleType": 17,
-    "ToRemoveFiles": [
-      "Reports\\部品倉出メニュー\\倉出しメニュー（ひもつき品）.json",
-      "Reports\\部品倉出メニュー\\倉出しメニュー（ひもつき品）.rdlx"
-    ]
+    "ModuleType": 17
   },
   {
     "ModuleName": "PageReport/※削除※",
@@ -222,17 +189,7 @@
   },
   {
     "ModuleName": "PageReport/倉出しメニュー（在庫品）",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-03T15:15:33.0145353+09:00",
-    "ModuleType": 17,
-    "ToRemoveFiles": [
-      "Reports\\部品倉出メニュー\\倉出しメニュー（在庫品）.json",
-      "Reports\\部品倉出メニュー\\倉出しメニュー（在庫品）.rdlx"
-    ]
+    "ModuleType": 17
   },
   {
     "ModuleName": "PageReport/倉出しメニュー（在庫品※バックアップレポート）",
@@ -328,12 +285,6 @@
   },
   {
     "ModuleName": "Table/mkoteiname",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-03T15:11:33.3901303+09:00",
     "ModuleType": 7
   }
 ]

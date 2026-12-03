@@ -152,10 +152,11 @@
   },
   "Relations": [
     {
-      "PrimaryTable": "ymia_v_kuradashi_kotei_select",
-      "PrimaryColumn": "倉出工程コード",
+      "PrimaryTable": "mkoteiname",
+      "PrimaryColumn": "KOTEI_CODE",
       "ForeignTable": "ymia_v_kuradashi_buhin",
-      "ForeignColumn": "倉出工程"
+      "ForeignColumn": "倉出工程",
+      "IsDetailTableRelation": false
     }
   ],
   "Indexes": []

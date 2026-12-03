@@ -8,7 +8,7 @@
         "TableName": "ymia_v_kuradashi_buhin",
         "BindingInfos": [
           {
-            "GUID": "b82050fd-dcc9-4bd1-8783-322e4cae44f0",
+            "GUID": "01e24e92-037c-4690-b468-ebc00f0c71ed",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "製番",
@@ -17,7 +17,7 @@
             "ColumnName": "製番"
           },
           {
-            "GUID": "ecfdd6f8-629b-4351-ac1b-0962faced408",
+            "GUID": "bfe76965-9eb9-4e41-b57d-6cf97b56f76a",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "倉出品番",
@@ -26,7 +26,7 @@
             "ColumnName": "倉出品番"
           },
           {
-            "GUID": "2c513e7c-9593-4c73-abfe-a08e54626037",
+            "GUID": "e3f3a39c-678a-4453-b519-96ee0e14b4d9",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "品名",
@@ -35,7 +35,7 @@
             "ColumnName": "品名"
           },
           {
-            "GUID": "9ab84d6a-d49f-4aa1-bb83-e6b3612cfcca",
+            "GUID": "da6a0000-0025-4615-b77d-0a8ab49fe8ac",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "規格・寸法",
@@ -44,7 +44,7 @@
             "ColumnName": "規格_寸法"
           },
           {
-            "GUID": "4bf05f1e-9f37-4396-bc3d-7511fa40a548",
+            "GUID": "c77bcb8f-8622-4b96-92ca-6da19d06c080",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "在庫管理区分",
@@ -53,7 +53,7 @@
             "ColumnName": "在庫管理区分"
           },
           {
-            "GUID": "91f9b454-9603-4b52-9b1d-dcf7a69ee456",
+            "GUID": "d811c869-5d3a-4ca9-bbe2-a580b7a00fac",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "倉出工程",
@@ -62,21 +62,7 @@
             "ColumnName": "倉出工程"
           },
           {
-            "GUID": "e2174021-47d2-4474-ac35-867ff43f55b3",
-            "BindingInfo": {
-              "TableName": "ymia_v_kuradashi_buhin",
-              "ColumnName": "倉出工程",
-              "GUID": "092eff82-08ee-4574-b314-5bd64a246cac",
-              "RelationBinding": {
-                "RelatedTable": "ymia_v_kuradashi_kotei_select",
-                "RelatedColumn": "倉出工程コード",
-                "DisplayColumn": "倉出工程名"
-              }
-            },
-            "ColumnName": "倉出工程名"
-          },
-          {
-            "GUID": "53f3d557-4431-4aac-ad40-31d2df80392b",
+            "GUID": "4e819416-2631-4e11-8ddc-65daebc3d991",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "伝票番号",
@@ -85,7 +71,7 @@
             "ColumnName": "伝票番号"
           },
           {
-            "GUID": "0a241e58-d4c7-4f74-9a6f-2e6f6d4a297d",
+            "GUID": "b6b34d57-a5b6-4ea9-b75f-968052bf3113",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "倉出予定日",
@@ -94,7 +80,7 @@
             "ColumnName": "倉出予定日"
           },
           {
-            "GUID": "61877792-c4eb-425c-811c-4e9ead0243b8",
+            "GUID": "39cfa9e5-49fc-427d-8dc4-2df2c9cf1d05",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "倉出4日前",
@@ -103,7 +89,7 @@
             "ColumnName": "倉出4日前"
           },
           {
-            "GUID": "8a8d1c17-f3d8-486a-8a23-68a5fee9d53b",
+            "GUID": "2168b972-b29b-4e8d-a4ef-58f343ef54cd",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "予定数量",
@@ -112,7 +98,7 @@
             "ColumnName": "予定数量"
           },
           {
-            "GUID": "e3374045-bd6e-4415-a2f8-c1dadfee20aa",
+            "GUID": "31f8505a-67e9-468c-bde7-5dc1c1682db7",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "単位",
@@ -121,7 +107,7 @@
             "ColumnName": "単位"
           },
           {
-            "GUID": "e01555f1-175c-4286-b7d2-e83f17b9570d",
+            "GUID": "dff67937-d071-40ca-b160-194cf7417960",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "ロケーション（棚番）",
@@ -130,7 +116,7 @@
             "ColumnName": "ロケーション_棚番_"
           },
           {
-            "GUID": "7ebfb833-730b-4227-a4ed-ab9ca50f04c0",
+            "GUID": "03af85c4-5167-4ec3-85e1-e1e8856284f6",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "購買区分",
@@ -139,13 +125,27 @@
             "ColumnName": "購買区分"
           },
           {
-            "GUID": "466ec0b0-44c2-4720-acf2-5292349b27a8",
+            "GUID": "f9f407c6-f086-472d-9846-717bc39c1221",
             "BindingInfo": {
               "TableName": "ymia_v_kuradashi_buhin",
               "ColumnName": "区分名称",
               "GUID": "1717262d-f982-4152-bbc5-bc3929c3e134"
             },
             "ColumnName": "区分名称"
+          },
+          {
+            "GUID": "37d239cc-8e2b-4296-b04e-812effb51966",
+            "BindingInfo": {
+              "TableName": "ymia_v_kuradashi_buhin",
+              "ColumnName": "倉出工程",
+              "GUID": "9a44ed1f-6ba8-4c53-8dee-275d252e3596",
+              "RelationBinding": {
+                "RelatedTable": "mkoteiname",
+                "RelatedColumn": "KOTEI_CODE",
+                "DisplayColumn": "KOTEI_NAME"
+              }
+            },
+            "ColumnName": "工程名"
           }
         ],
         "SqlCondition": {
@@ -208,8 +208,8 @@
         "string",
         "string",
         "string",
-        "string",
         "number",
+        "string",
         "string",
         "string",
         "string",
