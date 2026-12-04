@@ -306,5 +306,15 @@
     },
     "LockDateTime": "2026-12-04T13:49:23.06655+09:00",
     "ModuleType": 17
+  },
+  {
+    "ModuleName": "TableView/ymia_v_kuradashi_buhin_zaiko",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\ME023221",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-04T14:03:57.3425236+09:00",
+    "ModuleType": 23
   }
 ]
