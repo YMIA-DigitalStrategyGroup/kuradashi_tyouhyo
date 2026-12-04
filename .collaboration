@@ -181,7 +181,17 @@
   },
   {
     "ModuleName": "PageReport/倉出しメニュー（ひもつき品）",
-    "ModuleType": 17
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\ME023221",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-04T14:32:20.2093858+09:00",
+    "ModuleType": 17,
+    "ToRemoveFiles": [
+      "Reports\\部品倉出メニュー\\倉出しメニュー（ひもつき品）.json",
+      "Reports\\部品倉出メニュー\\倉出しメニュー（ひもつき品）.rdlx"
+    ]
   },
   {
     "ModuleName": "PageReport/※削除※",
